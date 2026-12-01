@@ -35,7 +35,7 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "MIS",
+              "Title": "MIS.csproj",
               "DocumentMoniker": "D:\\MIS\\MIS\\MIS\\MIS.csproj",
               "RelativeDocumentMoniker": "MIS\\MIS.csproj",
               "ToolTip": "D:\\MIS\\MIS\\MIS\\MIS.csproj",
@@ -55,8 +55,7 @@
               "RelativeToolTip": "MIS\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-27T02:10:07.602Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-27T02:10:07.602Z"
             },
             {
               "$type": "Document",
@@ -80,8 +79,7 @@
               "RelativeToolTip": "MIS\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T07:56:41.822Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T07:56:41.822Z"
             }
           ]
         }
