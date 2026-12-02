@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "D:\\MIS\\MIS\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{6A7C085C-0B46-4E1C-BB5C-FAF7A61B481F}|MIS\\MIS.csproj|d:\\mis\\mis\\mis\\controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A7C085C-0B46-4E1C-BB5C-FAF7A61B481F}|MIS\\MIS.csproj|solutionrelative:mis\\controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A7C085C-0B46-4E1C-BB5C-FAF7A61B481F}|MIS\\MIS.csproj|d:\\mis\\mis\\mis\\views\\supplier\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A7C085C-0B46-4E1C-BB5C-FAF7A61B481F}|MIS\\MIS.csproj|solutionrelative:mis\\views\\supplier\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A7C085C-0B46-4E1C-BB5C-FAF7A61B481F}|MIS\\MIS.csproj|d:\\mis\\mis\\mis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A7C085C-0B46-4E1C-BB5C-FAF7A61B481F}|MIS\\MIS.csproj|solutionrelative:mis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6A7C085C-0B46-4E1C-BB5C-FAF7A61B481F}|MIS\\MIS.csproj|d:\\mis\\mis\\mis\\mis.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{6A7C085C-0B46-4E1C-BB5C-FAF7A61B481F}|MIS\\MIS.csproj|solutionrelative:mis\\mis.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
@@ -13,10 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{6A7C085C-0B46-4E1C-BB5C-FAF7A61B481F}|MIS\\MIS.csproj|d:\\mis\\mis\\mis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{6A7C085C-0B46-4E1C-BB5C-FAF7A61B481F}|MIS\\MIS.csproj|solutionrelative:mis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A7C085C-0B46-4E1C-BB5C-FAF7A61B481F}|MIS\\MIS.csproj|d:\\mis\\mis\\mis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A7C085C-0B46-4E1C-BB5C-FAF7A61B481F}|MIS\\MIS.csproj|solutionrelative:mis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,20 +42,45 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\MIS\\MIS\\MIS\\Views\\Supplier\\Index.cshtml",
+              "RelativeDocumentMoniker": "MIS\\Views\\Supplier\\Index.cshtml",
+              "ToolTip": "D:\\MIS\\MIS\\MIS\\Views\\Supplier\\Index.cshtml",
+              "RelativeToolTip": "MIS\\Views\\Supplier\\Index.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T06:58:21.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "SupplierController.cs",
+              "DocumentMoniker": "D:\\MIS\\MIS\\MIS\\Controllers\\SupplierController.cs",
+              "RelativeDocumentMoniker": "MIS\\Controllers\\SupplierController.cs",
+              "ToolTip": "D:\\MIS\\MIS\\MIS\\Controllers\\SupplierController.cs",
+              "RelativeToolTip": "MIS\\Controllers\\SupplierController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAowB8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T06:57:57.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "MIS.csproj",
               "DocumentMoniker": "D:\\MIS\\MIS\\MIS\\MIS.csproj",
               "RelativeDocumentMoniker": "MIS\\MIS.csproj",
               "ToolTip": "D:\\MIS\\MIS\\MIS\\MIS.csproj",
               "RelativeToolTip": "MIS\\MIS.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-01T01:40:19.494Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T01:40:19.494Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\MIS\\MIS\\MIS\\appsettings.json",
               "RelativeDocumentMoniker": "MIS\\appsettings.json",
@@ -59,19 +92,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\MIS\\MIS\\MIS\\Program.cs",
               "RelativeDocumentMoniker": "MIS\\Program.cs",
               "ToolTip": "D:\\MIS\\MIS\\MIS\\Program.cs",
               "RelativeToolTip": "MIS\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-27T02:10:04.746Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "HomeController.cs",
               "DocumentMoniker": "D:\\MIS\\MIS\\MIS\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "MIS\\Controllers\\HomeController.cs",

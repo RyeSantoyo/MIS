@@ -1,0 +1,1025 @@
+2026-12-02 15:05:37.515 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-02 15:05:37.976 +08:00 [INF] Now listening on: https://localhost:7167
+2026-12-02 15:05:37.978 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-02 15:05:38.037 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-02 15:05:38.038 +08:00 [INF] Hosting environment: Development
+2026-12-02 15:05:38.038 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-02 15:05:39.729 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/ - null null
+2026-12-02 15:05:39.981 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 15:05:40.083 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-02 15:05:40.101 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 15:05:40.248 +08:00 [INF] Executed ViewResult - view Index executed in 151.0388ms.
+2026-12-02 15:05:40.253 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 166.014ms
+2026-12-02 15:05:40.256 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 15:05:40.264 +08:00 [INF] HTTP GET / responded 200 in 302.9969 ms
+2026-12-02 15:05:40.278 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/ - 200 null text/html; charset=utf-8 572.2441ms
+2026-12-02 15:05:40.298 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-02 15:05:40.298 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-02 15:05:40.300 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-02 15:05:40.298 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-02 15:05:40.299 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-02 15:05:40.299 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-02 15:05:40.304 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 15:05:40.323 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 15:05:40.345 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-02 15:05:40.346 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-02 15:05:40.352 +08:00 [INF] HTTP GET /js/site.js responded 200 in 24.0866 ms
+2026-12-02 15:05:40.359 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 43.9813 ms
+2026-12-02 15:05:40.366 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 65.6734ms
+2026-12-02 15:05:40.379 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 81.4771ms
+2026-12-02 15:05:40.346 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-02 15:05:40.366 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 61.4307ms
+2026-12-02 15:05:40.392 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-02 15:05:40.390 +08:00 [INF] HTTP GET /css/site.css responded 200 in 55.3407 ms
+2026-12-02 15:05:40.392 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-02 15:05:40.394 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-02 15:05:40.395 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 66.9109 ms
+2026-12-02 15:05:40.396 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 99.5025ms
+2026-12-02 15:05:40.397 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 87.1818 ms
+2026-12-02 15:05:40.404 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 106.0544ms
+2026-12-02 15:05:40.409 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 111.8845ms
+2026-12-02 15:05:40.400 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 67.9255 ms
+2026-12-02 15:05:40.421 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 125.0223ms
+2026-12-02 15:05:40.459 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 137.5036ms
+2026-12-02 15:05:40.512 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-02 15:05:40.519 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-02 15:05:40.521 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 5.4648 ms
+2026-12-02 15:05:40.524 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 11.8785ms
+2026-12-02 15:05:45.391 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 15:05:45.408 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 15:05:45.414 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 15:05:45.733 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 15:05:45.800 +08:00 [INF] Executed ViewResult - view Index executed in 68.4695ms.
+2026-12-02 15:05:45.806 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 389.3223ms
+2026-12-02 15:05:45.807 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 15:05:45.808 +08:00 [INF] HTTP GET /Supplier responded 200 in 402.8025 ms
+2026-12-02 15:05:45.809 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 418.9533ms
+2026-12-02 15:05:45.838 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 15:05:45.838 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 15:05:45.844 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 6.292ms
+2026-12-02 15:05:45.857 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.4196ms
+2026-12-02 15:05:53.393 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-02 15:05:53.397 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 1.5674 ms
+2026-12-02 15:05:53.400 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 6.9023ms
+2026-12-02 15:05:53.406 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-02 15:05:53.427 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-02 15:05:53.449 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-02 15:05:53.451 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 22.4394 ms
+2026-12-02 15:05:53.453 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 27.0472ms
+2026-12-02 15:05:53.553 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-02 15:05:53.585 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-02 15:05:53.587 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 28.3356 ms
+2026-12-02 15:05:53.588 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 37.7916ms
+2026-12-02 15:05:54.368 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 15:05:54.373 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 15:05:54.374 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 15:05:54.387 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 15:05:54.393 +08:00 [INF] Executed ViewResult - view Index executed in 7.5173ms.
+2026-12-02 15:05:54.395 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 20.0902ms
+2026-12-02 15:05:54.396 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 15:05:54.398 +08:00 [INF] HTTP GET /Supplier responded 200 in 24.4610 ms
+2026-12-02 15:05:54.399 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 31.623ms
+2026-12-02 15:05:54.439 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-02 15:05:54.441 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.4017 ms
+2026-12-02 15:05:54.443 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 4.8681ms
+2026-12-02 15:05:54.445 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-02 15:05:54.454 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-02 15:05:54.461 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-02 15:05:54.462 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 15:05:54.462 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-02 15:05:54.467 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 15:05:54.468 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 5.6724ms
+2026-12-02 15:05:54.471 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-02 15:05:54.462 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-02 15:05:54.478 +08:00 [INF] HTTP GET /js/site.js responded 200 in 8.3156 ms
+2026-12-02 15:05:54.462 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-02 15:05:54.486 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.4168ms
+2026-12-02 15:05:54.487 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-02 15:05:54.486 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 23.5526ms
+2026-12-02 15:05:54.492 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-02 15:05:54.462 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-02 15:05:54.463 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-02 15:05:54.494 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 11.8563 ms
+2026-12-02 15:05:54.496 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 6.6705 ms
+2026-12-02 15:05:54.499 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 42.3998 ms
+2026-12-02 15:05:54.467 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-02 15:05:54.501 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-02 15:05:54.502 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 39.3747ms
+2026-12-02 15:05:54.503 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 41.0316ms
+2026-12-02 15:05:54.504 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 52.0787ms
+2026-12-02 15:05:54.505 +08:00 [INF] HTTP GET /css/site.css responded 200 in 40.3914 ms
+2026-12-02 15:05:54.506 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 8.2150 ms
+2026-12-02 15:05:54.511 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 51.0258ms
+2026-12-02 15:05:54.513 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 50.3366ms
+2026-12-02 15:05:54.584 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-02 15:05:54.599 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-02 15:05:54.602 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 15.0549 ms
+2026-12-02 15:05:54.605 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 21.1952ms
+2026-12-02 15:05:54.635 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-02 15:05:54.650 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-02 15:05:54.652 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 13.1433 ms
+2026-12-02 15:05:54.654 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 19.0407ms
+2026-12-02 15:05:54.684 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-02 15:05:54.694 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-02 15:05:54.697 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 9.4789 ms
+2026-12-02 15:05:54.699 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 15.067ms
+2026-12-02 15:06:08.887 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 15:06:08.892 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 15:06:08.893 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 15:06:08.904 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 15:06:08.907 +08:00 [INF] Executed ViewResult - view Index executed in 3.2278ms.
+2026-12-02 15:06:08.908 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 13.7016ms
+2026-12-02 15:06:08.909 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 15:06:08.909 +08:00 [INF] HTTP GET /Supplier responded 200 in 17.8193 ms
+2026-12-02 15:06:08.911 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 24.4522ms
+2026-12-02 15:06:08.965 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-02 15:06:08.968 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-02 15:06:08.970 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-02 15:06:08.973 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 15:06:08.980 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 15:06:08.977 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-02 15:06:08.977 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-02 15:06:08.986 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.2433 ms
+2026-12-02 15:06:08.988 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 19.6107 ms
+2026-12-02 15:06:08.991 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 13.6047ms
+2026-12-02 15:06:08.994 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 28.446ms
+2026-12-02 15:06:08.973 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-02 15:06:08.975 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-02 15:06:08.981 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 8.1456ms
+2026-12-02 15:06:08.998 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 17.8351ms
+2026-12-02 15:06:09.000 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-02 15:06:09.007 +08:00 [INF] HTTP GET /css/site.css responded 200 in 33.8803 ms
+2026-12-02 15:06:08.979 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-02 15:06:08.973 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-02 15:06:08.973 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-02 15:06:09.035 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-02 15:06:09.028 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 60.1007ms
+2026-12-02 15:06:09.039 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-02 15:06:09.015 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-02 15:06:09.052 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 17.3189 ms
+2026-12-02 15:06:09.054 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 48.0050 ms
+2026-12-02 15:06:09.032 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 55.6758 ms
+2026-12-02 15:06:09.042 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-02 15:06:09.056 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-02 15:06:09.056 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 83.2629ms
+2026-12-02 15:06:09.057 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 84.523ms
+2026-12-02 15:06:09.058 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 88.3206ms
+2026-12-02 15:06:09.059 +08:00 [INF] HTTP GET /js/site.js responded 200 in 20.3355 ms
+2026-12-02 15:06:09.060 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 17.6819 ms
+2026-12-02 15:06:09.072 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 98.4391ms
+2026-12-02 15:06:09.074 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 38.6964ms
+2026-12-02 15:06:09.136 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-02 15:06:09.144 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-02 15:06:09.146 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 4.8784 ms
+2026-12-02 15:06:09.148 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 12.9028ms
+2026-12-02 15:06:09.212 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-02 15:06:09.227 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-02 15:06:09.229 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 14.1664 ms
+2026-12-02 15:06:09.231 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 18.8219ms
+2026-12-02 15:08:04.689 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-02 15:08:04.837 +08:00 [INF] Now listening on: https://localhost:7167
+2026-12-02 15:08:04.838 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-02 15:08:04.887 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-02 15:08:04.888 +08:00 [INF] Hosting environment: Development
+2026-12-02 15:08:04.888 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-02 15:08:05.528 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/ - null null
+2026-12-02 15:08:05.725 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 15:08:05.759 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-02 15:08:05.775 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 15:08:05.861 +08:00 [INF] Executed ViewResult - view Index executed in 93.3663ms.
+2026-12-02 15:08:05.867 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 105.4292ms
+2026-12-02 15:08:05.872 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 15:08:05.882 +08:00 [INF] HTTP GET / responded 200 in 179.0140 ms
+2026-12-02 15:08:05.893 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/ - 200 null text/html; charset=utf-8 394.1259ms
+2026-12-02 15:08:05.929 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 15:08:05.929 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 15:08:05.958 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 29.3781ms
+2026-12-02 15:08:05.999 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 69.7619ms
+2026-12-02 15:08:09.076 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 15:08:09.089 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 15:08:09.094 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 15:08:09.283 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 15:08:09.300 +08:00 [INF] Executed ViewResult - view Index executed in 17.2895ms.
+2026-12-02 15:08:09.304 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 209.3389ms
+2026-12-02 15:08:09.306 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 15:08:09.307 +08:00 [INF] HTTP GET /Supplier responded 200 in 219.7371 ms
+2026-12-02 15:08:09.310 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 235.5235ms
+2026-12-02 15:08:09.334 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 15:08:09.334 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 15:08:09.341 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 6.5904ms
+2026-12-02 15:08:09.362 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.9462ms
+2026-12-02 16:24:52.166 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-02 16:24:52.328 +08:00 [INF] Now listening on: https://localhost:7167
+2026-12-02 16:24:52.330 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-02 16:24:52.388 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-02 16:24:52.389 +08:00 [INF] Hosting environment: Development
+2026-12-02 16:24:52.390 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-02 16:24:55.451 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/ - null null
+2026-12-02 16:24:55.624 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:24:55.657 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-02 16:24:55.667 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:24:55.744 +08:00 [INF] Executed ViewResult - view Index executed in 78.6453ms.
+2026-12-02 16:24:55.747 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 88.1072ms
+2026-12-02 16:24:55.749 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:24:55.752 +08:00 [INF] HTTP GET / responded 200 in 143.2736 ms
+2026-12-02 16:24:55.764 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/ - 200 null text/html; charset=utf-8 325.9969ms
+2026-12-02 16:24:55.810 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:24:55.811 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:24:55.833 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 22.4782ms
+2026-12-02 16:24:55.887 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 76.2228ms
+2026-12-02 16:25:02.476 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:25:02.488 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:25:02.492 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:25:02.725 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Incorrect syntax near the keyword 'From'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 43
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 44
+ClientConnectionId:af4ea7a4-9436-492d-93cf-4241ff36778d
+Error Number:156,State:1,Class:15
+2026-12-02 16:25:02.774 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:25:02.780 +08:00 [INF] Executed ViewResult - view Index executed in 6.6072ms.
+2026-12-02 16:25:02.782 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 289.0064ms
+2026-12-02 16:25:02.784 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:25:02.785 +08:00 [INF] HTTP GET /Supplier responded 200 in 298.6949 ms
+2026-12-02 16:25:02.787 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 312.4931ms
+2026-12-02 16:25:02.808 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:25:02.808 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:25:02.816 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 7.6717ms
+2026-12-02 16:25:02.825 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 17.7022ms
+2026-12-02 16:25:25.655 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-02 16:25:25.662 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 2.3746 ms
+2026-12-02 16:25:25.666 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 9.2925ms
+2026-12-02 16:25:25.672 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-02 16:25:25.757 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-02 16:25:25.770 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-02 16:25:25.838 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-02 16:25:25.838 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-02 16:25:25.839 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 79.7185 ms
+2026-12-02 16:25:25.840 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 56.4118 ms
+2026-12-02 16:25:25.841 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 84.3653ms
+2026-12-02 16:25:25.842 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 72.9431ms
+2026-12-02 16:25:26.845 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:25:26.856 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:25:26.858 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:25:26.899 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Incorrect syntax near the keyword 'From'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 43
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 44
+ClientConnectionId:af4ea7a4-9436-492d-93cf-4241ff36778d
+Error Number:156,State:1,Class:15
+2026-12-02 16:25:26.908 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:25:26.909 +08:00 [INF] Executed ViewResult - view Index executed in 1.889ms.
+2026-12-02 16:25:26.910 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 50.6948ms
+2026-12-02 16:25:26.911 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:25:26.912 +08:00 [INF] HTTP GET /Supplier responded 200 in 56.0644 ms
+2026-12-02 16:25:26.915 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 69.4739ms
+2026-12-02 16:25:26.972 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-02 16:25:26.974 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-02 16:25:26.974 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-02 16:25:26.981 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-02 16:25:26.981 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-02 16:25:26.995 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.9413 ms
+2026-12-02 16:25:26.981 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-02 16:25:27.003 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 21.3962ms
+2026-12-02 16:25:26.992 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-02 16:25:26.981 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-02 16:25:26.992 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:25:27.012 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-02 16:25:27.013 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 24.1289 ms
+2026-12-02 16:25:26.981 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:25:27.022 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 47.3459ms
+2026-12-02 16:25:27.031 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-02 16:25:26.988 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-02 16:25:27.031 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.7497ms
+2026-12-02 16:25:27.030 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 48.2507ms
+2026-12-02 16:25:27.002 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-02 16:25:27.009 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-02 16:25:27.033 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-02 16:25:27.035 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 20.5088 ms
+2026-12-02 16:25:27.036 +08:00 [INF] HTTP GET /css/site.css responded 200 in 54.5560 ms
+2026-12-02 16:25:27.043 +08:00 [INF] HTTP GET /js/site.js responded 200 in 44.6029 ms
+2026-12-02 16:25:27.044 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 68.6361 ms
+2026-12-02 16:25:27.045 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 36.5444 ms
+2026-12-02 16:25:27.047 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 65.9902ms
+2026-12-02 16:25:27.048 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 74.3252ms
+2026-12-02 16:25:27.049 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 68.5873ms
+2026-12-02 16:25:27.051 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 80.1669ms
+2026-12-02 16:25:27.053 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 72.7839ms
+2026-12-02 16:25:27.118 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-02 16:25:27.118 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-02 16:25:27.145 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-02 16:25:27.148 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 22.4391 ms
+2026-12-02 16:25:27.148 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-02 16:25:27.150 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 32.9279ms
+2026-12-02 16:25:27.151 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 23.0255 ms
+2026-12-02 16:25:27.156 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-02 16:25:27.160 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 42.7105ms
+2026-12-02 16:25:27.166 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-02 16:25:27.169 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 6.4672 ms
+2026-12-02 16:25:27.172 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 16.8325ms
+2026-12-02 16:26:02.216 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:26:02.221 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:26:02.224 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:26:02.251 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Incorrect syntax near the keyword 'From'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index()
+   at MIS.Controllers.SupplierController.Index()
+ClientConnectionId:af4ea7a4-9436-492d-93cf-4241ff36778d
+Error Number:156,State:1,Class:15
+2026-12-02 16:26:02.255 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:26:02.265 +08:00 [INF] Executed ViewResult - view Index executed in 11.5206ms.
+2026-12-02 16:26:02.266 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 38.9867ms
+2026-12-02 16:26:02.267 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:26:02.268 +08:00 [INF] HTTP GET /Supplier responded 200 in 47.7107 ms
+2026-12-02 16:26:02.270 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 53.9972ms
+2026-12-02 16:26:02.311 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-02 16:26:02.311 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-02 16:26:02.317 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-02 16:26:02.337 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-02 16:26:02.339 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-02 16:26:02.343 +08:00 [INF] HTTP GET /css/site.css responded 200 in 11.5868 ms
+2026-12-02 16:26:02.343 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-02 16:26:02.344 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 9.6469 ms
+2026-12-02 16:26:02.348 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 36.8918ms
+2026-12-02 16:26:02.351 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 28.8397 ms
+2026-12-02 16:26:02.352 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-02 16:26:02.354 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 40.7967ms
+2026-12-02 16:26:02.366 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-02 16:26:02.362 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 1.7602 ms
+2026-12-02 16:26:02.368 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-02 16:26:02.373 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 21.1231ms
+2026-12-02 16:26:02.381 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-02 16:26:02.366 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-02 16:26:02.358 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 48.7429ms
+2026-12-02 16:26:02.386 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 14.9847 ms
+2026-12-02 16:26:02.384 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-02 16:26:02.381 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-02 16:26:02.393 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 27.6731ms
+2026-12-02 16:26:02.391 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-02 16:26:02.401 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:26:02.401 +08:00 [INF] HTTP GET /js/site.js responded 200 in 22.8912 ms
+2026-12-02 16:26:02.404 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 16.6485 ms
+2026-12-02 16:26:02.408 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 6.708ms
+2026-12-02 16:26:02.409 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 40.7489ms
+2026-12-02 16:26:02.410 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 44.5812ms
+2026-12-02 16:26:02.419 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:26:02.423 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-02 16:26:02.440 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 21.8471ms
+2026-12-02 16:26:02.442 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-02 16:26:02.452 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 26.5695 ms
+2026-12-02 16:26:02.454 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 30.9714ms
+2026-12-02 16:26:02.460 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-02 16:26:02.476 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-02 16:26:02.478 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 14.8234 ms
+2026-12-02 16:26:02.481 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 20.9961ms
+2026-12-02 16:26:02.504 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-02 16:26:02.513 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-02 16:26:02.515 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 6.3168 ms
+2026-12-02 16:26:02.517 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 14.2806ms
+2026-12-02 16:27:24.207 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:27:24.215 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:27:24.219 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:27:24.241 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Incorrect syntax near the keyword 'From'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index()
+   at MIS.Controllers.SupplierController.Index()
+ClientConnectionId:af4ea7a4-9436-492d-93cf-4241ff36778d
+Error Number:156,State:1,Class:15
+2026-12-02 16:27:24.245 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:27:24.252 +08:00 [INF] Executed ViewResult - view Index executed in 8.4939ms.
+2026-12-02 16:27:24.253 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 32.8032ms
+2026-12-02 16:27:24.254 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:27:24.255 +08:00 [INF] HTTP GET /Supplier responded 200 in 40.5196 ms
+2026-12-02 16:27:24.257 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 50.8058ms
+2026-12-02 16:27:24.278 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-02 16:27:24.281 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-02 16:27:24.282 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 1.6384 ms
+2026-12-02 16:27:24.282 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-02 16:27:24.291 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 13.3206ms
+2026-12-02 16:27:24.286 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-02 16:27:24.302 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-02 16:27:24.308 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-02 16:27:24.303 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-02 16:27:24.309 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-02 16:27:24.310 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 4.8961 ms
+2026-12-02 16:27:24.311 +08:00 [INF] HTTP GET /css/site.css responded 200 in 15.2822 ms
+2026-12-02 16:27:24.312 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 26.1461 ms
+2026-12-02 16:27:24.313 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 27.7304ms
+2026-12-02 16:27:24.314 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 32.373ms
+2026-12-02 16:27:24.316 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 34.9123ms
+2026-12-02 16:27:24.321 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-02 16:27:24.323 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-02 16:27:24.323 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-02 16:27:24.329 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-02 16:27:24.333 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-02 16:27:24.335 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-02 16:27:24.335 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 10.2042 ms
+2026-12-02 16:27:24.336 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 6.8046 ms
+2026-12-02 16:27:24.337 +08:00 [INF] HTTP GET /js/site.js responded 200 in 3.2608 ms
+2026-12-02 16:27:24.338 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 16.844ms
+2026-12-02 16:27:24.339 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 16.8917ms
+2026-12-02 16:27:24.340 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 18.2052ms
+2026-12-02 16:27:24.342 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:27:24.351 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 9.114ms
+2026-12-02 16:27:24.351 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:27:24.354 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-02 16:27:24.368 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 16.7402ms
+2026-12-02 16:27:24.369 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-02 16:27:24.370 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-02 16:27:24.375 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 17.5159 ms
+2026-12-02 16:27:24.378 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 24.2271ms
+2026-12-02 16:27:24.383 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-02 16:27:24.385 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 11.9062 ms
+2026-12-02 16:27:24.386 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 17.9459ms
+2026-12-02 16:27:24.407 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-02 16:27:24.412 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-02 16:27:24.414 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 4.5557 ms
+2026-12-02 16:27:24.416 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 9.4145ms
+2026-12-02 16:27:30.126 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-02 16:27:30.290 +08:00 [INF] Now listening on: https://localhost:7167
+2026-12-02 16:27:30.291 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-02 16:27:30.331 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-02 16:27:30.331 +08:00 [INF] Hosting environment: Development
+2026-12-02 16:27:30.332 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-02 16:27:31.183 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/ - null null
+2026-12-02 16:27:31.360 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:27:31.406 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-02 16:27:31.427 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:27:31.507 +08:00 [INF] Executed ViewResult - view Index executed in 90.4457ms.
+2026-12-02 16:27:31.510 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 101.665ms
+2026-12-02 16:27:31.511 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:27:31.515 +08:00 [INF] HTTP GET / responded 200 in 173.6039 ms
+2026-12-02 16:27:31.524 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/ - 200 null text/html; charset=utf-8 349.0562ms
+2026-12-02 16:27:31.541 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:27:31.548 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:27:31.557 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 15.1254ms
+2026-12-02 16:27:31.586 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 38.6582ms
+2026-12-02 16:27:35.288 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:27:35.301 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:27:35.306 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:27:35.461 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Incorrect syntax near the keyword 'From'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 43
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 44
+ClientConnectionId:43de0932-1394-49af-86cd-272b6c00f7c4
+Error Number:156,State:1,Class:15
+2026-12-02 16:27:35.483 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:27:35.488 +08:00 [INF] Executed ViewResult - view Index executed in 5.8493ms.
+2026-12-02 16:27:35.489 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 182.7386ms
+2026-12-02 16:27:35.490 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:27:35.491 +08:00 [INF] HTTP GET /Supplier responded 200 in 192.8766 ms
+2026-12-02 16:27:35.494 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 205.5777ms
+2026-12-02 16:27:35.515 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:27:35.516 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:27:35.522 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 6.5698ms
+2026-12-02 16:27:35.543 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.158ms
+2026-12-02 16:27:40.605 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-02 16:27:40.609 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 1.0625 ms
+2026-12-02 16:27:40.610 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 5.1982ms
+2026-12-02 16:27:40.614 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-02 16:27:40.700 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-02 16:27:40.707 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-02 16:27:40.740 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-02 16:27:40.740 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-02 16:27:40.741 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 38.6769 ms
+2026-12-02 16:27:40.742 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 32.5653 ms
+2026-12-02 16:27:40.743 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 42.6787ms
+2026-12-02 16:27:40.744 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 37.172ms
+2026-12-02 16:27:42.160 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:27:42.169 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:27:42.171 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:27:42.214 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Incorrect syntax near the keyword 'From'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 43
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 44
+ClientConnectionId:43de0932-1394-49af-86cd-272b6c00f7c4
+Error Number:156,State:1,Class:15
+2026-12-02 16:27:42.223 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:27:42.224 +08:00 [INF] Executed ViewResult - view Index executed in 1.7866ms.
+2026-12-02 16:27:42.225 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 52.9577ms
+2026-12-02 16:27:42.226 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:27:42.227 +08:00 [INF] HTTP GET /Supplier responded 200 in 58.7686 ms
+2026-12-02 16:27:42.228 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 68.8739ms
+2026-12-02 16:27:42.288 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-02 16:27:42.289 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-02 16:27:42.291 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-02 16:27:42.292 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:27:42.292 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-02 16:27:42.291 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-02 16:27:42.311 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-02 16:27:42.291 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-02 16:27:42.316 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 25.0537 ms
+2026-12-02 16:27:42.301 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:27:42.325 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 37.5149ms
+2026-12-02 16:27:42.326 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-02 16:27:42.314 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-02 16:27:42.300 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-02 16:27:42.333 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 18.7816 ms
+2026-12-02 16:27:42.334 +08:00 [INF] HTTP GET /js/site.js responded 200 in 22.3861 ms
+2026-12-02 16:27:42.339 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.7177 ms
+2026-12-02 16:27:42.301 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-02 16:27:42.305 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-02 16:27:42.309 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 17.3379ms
+2026-12-02 16:27:42.326 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-02 16:27:42.340 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 48.925ms
+2026-12-02 16:27:42.340 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.1201ms
+2026-12-02 16:27:42.341 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 50.1305ms
+2026-12-02 16:27:42.343 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 42.9941ms
+2026-12-02 16:27:42.344 +08:00 [INF] HTTP GET /css/site.css responded 200 in 47.0279 ms
+2026-12-02 16:27:42.344 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 43.7656 ms
+2026-12-02 16:27:42.348 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 25.8914 ms
+2026-12-02 16:27:42.356 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-02 16:27:42.357 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 68.1739ms
+2026-12-02 16:27:42.358 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 67.2342ms
+2026-12-02 16:27:42.359 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 68.0513ms
+2026-12-02 16:27:42.421 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-02 16:27:42.426 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-02 16:27:42.423 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-02 16:27:42.429 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-02 16:27:42.436 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 9.0093 ms
+2026-12-02 16:27:42.444 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 22.5248ms
+2026-12-02 16:27:42.444 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-02 16:27:42.449 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-02 16:27:42.450 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 21.2323 ms
+2026-12-02 16:27:42.451 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 19.0584 ms
+2026-12-02 16:27:42.453 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 28.0452ms
+2026-12-02 16:27:42.455 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 32.3894ms
+2026-12-02 16:29:23.598 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:29:23.606 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:29:23.609 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:29:23.629 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Incorrect syntax near the keyword 'From'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index()
+   at MIS.Controllers.SupplierController.Index()
+ClientConnectionId:43de0932-1394-49af-86cd-272b6c00f7c4
+Error Number:156,State:1,Class:15
+2026-12-02 16:29:23.633 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:29:23.639 +08:00 [INF] Executed ViewResult - view Index executed in 7.0777ms.
+2026-12-02 16:29:23.640 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 29.8061ms
+2026-12-02 16:29:23.641 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:29:23.642 +08:00 [INF] HTTP GET /Supplier responded 200 in 36.2341 ms
+2026-12-02 16:29:23.643 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 44.962ms
+2026-12-02 16:29:23.665 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-02 16:29:23.666 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-02 16:29:23.665 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-02 16:29:23.678 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-02 16:29:23.680 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-02 16:29:23.681 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 6.7741 ms
+2026-12-02 16:29:23.681 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-02 16:29:23.683 +08:00 [INF] HTTP GET /css/site.css responded 200 in 5.0079 ms
+2026-12-02 16:29:23.682 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-02 16:29:23.689 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 22.7854ms
+2026-12-02 16:29:23.691 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.5859 ms
+2026-12-02 16:29:23.691 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 26.7992ms
+2026-12-02 16:29:23.692 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 23.2952 ms
+2026-12-02 16:29:23.696 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 14.5122ms
+2026-12-02 16:29:23.699 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 34.1986ms
+2026-12-02 16:29:23.701 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-02 16:29:23.701 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-02 16:29:23.707 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-02 16:29:23.712 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-02 16:29:23.701 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-02 16:29:23.714 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 9.2694 ms
+2026-12-02 16:29:23.713 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-02 16:29:23.715 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-02 16:29:23.717 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 16.5927ms
+2026-12-02 16:29:23.718 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 10.1776 ms
+2026-12-02 16:29:23.719 +08:00 [INF] HTTP GET /js/site.js responded 200 in 5.5967 ms
+2026-12-02 16:29:23.721 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:29:23.722 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 21.336ms
+2026-12-02 16:29:23.723 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 16.4636ms
+2026-12-02 16:29:23.726 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 5.6206ms
+2026-12-02 16:29:23.727 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:29:23.731 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-02 16:29:23.741 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-02 16:29:23.746 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.4851ms
+2026-12-02 16:29:23.748 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-02 16:29:23.754 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 17.2229 ms
+2026-12-02 16:29:23.756 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-02 16:29:23.756 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 25.0477ms
+2026-12-02 16:29:23.757 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 10.1195 ms
+2026-12-02 16:29:23.760 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 18.9662ms
+2026-12-02 16:29:23.776 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-02 16:29:23.781 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-02 16:29:23.782 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 3.8098 ms
+2026-12-02 16:29:23.783 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 7.7209ms
+2026-12-02 16:29:28.277 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-02 16:29:28.446 +08:00 [INF] Now listening on: https://localhost:7167
+2026-12-02 16:29:28.447 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-02 16:29:28.485 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-02 16:29:28.486 +08:00 [INF] Hosting environment: Development
+2026-12-02 16:29:28.487 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-02 16:29:29.000 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/ - null null
+2026-12-02 16:29:29.169 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:29:29.197 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-02 16:29:29.210 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:29:29.274 +08:00 [INF] Executed ViewResult - view Index executed in 66.2674ms.
+2026-12-02 16:29:29.277 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 76.3714ms
+2026-12-02 16:29:29.279 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:29:29.282 +08:00 [INF] HTTP GET / responded 200 in 125.3944 ms
+2026-12-02 16:29:29.289 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/ - 200 null text/html; charset=utf-8 305.9913ms
+2026-12-02 16:29:29.306 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:29:29.319 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:29:29.320 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 13.9913ms
+2026-12-02 16:29:29.349 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 29.2698ms
+2026-12-02 16:29:31.311 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:29:31.322 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:29:31.326 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:29:31.484 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Incorrect syntax near the keyword 'From'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 43
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 44
+ClientConnectionId:34f36c7e-2e44-4de5-b49f-40a5c33455a2
+Error Number:156,State:1,Class:15
+2026-12-02 16:29:31.504 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:29:31.509 +08:00 [INF] Executed ViewResult - view Index executed in 6.4118ms.
+2026-12-02 16:29:31.511 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 182.8327ms
+2026-12-02 16:29:31.512 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:29:31.514 +08:00 [INF] HTTP GET /Supplier responded 200 in 192.7308 ms
+2026-12-02 16:29:31.517 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 206.5429ms
+2026-12-02 16:29:31.554 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:29:31.557 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 3.092ms
+2026-12-02 16:29:31.558 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:29:31.577 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 18.7048ms
+2026-12-02 16:29:43.831 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:29:43.836 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:29:43.837 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:29:43.855 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:29:43.882 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Incorrect syntax near the keyword 'From'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index()
+   at MIS.Controllers.SupplierController.Index()
+ClientConnectionId:34f36c7e-2e44-4de5-b49f-40a5c33455a2
+Error Number:156,State:1,Class:15
+2026-12-02 16:29:43.889 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:29:43.890 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:29:43.891 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:29:43.897 +08:00 [INF] Executed ViewResult - view Index executed in 8.4398ms.
+2026-12-02 16:29:43.898 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 60.4135ms
+2026-12-02 16:29:43.899 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:29:43.902 +08:00 [INF] HTTP GET /Supplier responded 200 in 66.4758 ms
+2026-12-02 16:29:43.911 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Incorrect syntax near the keyword 'From'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index()
+   at MIS.Controllers.SupplierController.Index()
+ClientConnectionId:34f36c7e-2e44-4de5-b49f-40a5c33455a2
+Error Number:156,State:1,Class:15
+2026-12-02 16:29:43.912 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 81.4968ms
+2026-12-02 16:29:43.915 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:29:43.917 +08:00 [INF] Executed ViewResult - view Index executed in 2.4798ms.
+2026-12-02 16:29:43.918 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 25.7442ms
+2026-12-02 16:29:43.919 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:29:43.920 +08:00 [INF] HTTP GET /Supplier responded 200 in 31.3907 ms
+2026-12-02 16:29:43.921 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 66.356ms
+2026-12-02 16:29:43.950 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:29:43.951 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:29:43.957 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 6.2725ms
+2026-12-02 16:29:43.969 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.1912ms
+2026-12-02 16:29:43.977 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-02 16:29:44.002 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-02 16:29:44.005 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 25.3704 ms
+2026-12-02 16:29:44.007 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 29.8617ms
+2026-12-02 16:29:54.947 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:29:54.956 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:29:54.957 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:29:54.997 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Invalid column name 'FaxNo'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index()
+   at MIS.Controllers.SupplierController.Index()
+ClientConnectionId:34f36c7e-2e44-4de5-b49f-40a5c33455a2
+Error Number:207,State:1,Class:16
+2026-12-02 16:29:55.003 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:29:55.005 +08:00 [INF] Executed ViewResult - view Index executed in 1.5887ms.
+2026-12-02 16:29:55.006 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 48.0968ms
+2026-12-02 16:29:55.007 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:29:55.008 +08:00 [INF] HTTP GET /Supplier responded 200 in 51.6041 ms
+2026-12-02 16:29:55.009 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 61.6354ms
+2026-12-02 16:29:55.039 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-02 16:29:55.040 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-02 16:29:55.041 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-02 16:29:55.044 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:29:55.054 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-02 16:29:55.040 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-02 16:29:55.062 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 17.5152ms
+2026-12-02 16:29:55.063 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-02 16:29:55.062 +08:00 [INF] HTTP GET /css/site.css responded 200 in 13.4710 ms
+2026-12-02 16:29:55.041 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-02 16:29:55.045 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-02 16:29:55.067 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 22.9243 ms
+2026-12-02 16:29:55.068 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 27.7822ms
+2026-12-02 16:29:55.073 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-02 16:29:55.048 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:29:55.063 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-02 16:29:55.074 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 35.4701ms
+2026-12-02 16:29:55.076 +08:00 [INF] HTTP GET /js/site.js responded 200 in 3.6695 ms
+2026-12-02 16:29:55.078 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 23.1850 ms
+2026-12-02 16:29:55.083 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 38.1442ms
+2026-12-02 16:29:55.072 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-02 16:29:55.064 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-02 16:29:55.085 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.4995ms
+2026-12-02 16:29:55.086 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 45.2082ms
+2026-12-02 16:29:55.088 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 18.7050 ms
+2026-12-02 16:29:55.088 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 24.8398 ms
+2026-12-02 16:29:55.092 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 50.6004ms
+2026-12-02 16:29:55.093 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 52.7742ms
+2026-12-02 16:29:55.112 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-02 16:29:55.127 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-02 16:29:55.128 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 8.3177 ms
+2026-12-02 16:29:55.132 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 20.2372ms
+2026-12-02 16:29:56.264 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:29:56.270 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:29:56.275 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:29:56.300 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Invalid column name 'FaxNo'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index()
+   at MIS.Controllers.SupplierController.Index()
+ClientConnectionId:34f36c7e-2e44-4de5-b49f-40a5c33455a2
+Error Number:207,State:1,Class:16
+2026-12-02 16:29:56.304 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:29:56.307 +08:00 [INF] Executed ViewResult - view Index executed in 3.7709ms.
+2026-12-02 16:29:56.308 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 31.6246ms
+2026-12-02 16:29:56.308 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:29:56.309 +08:00 [INF] HTTP GET /Supplier responded 200 in 40.3307 ms
+2026-12-02 16:29:56.310 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 46.2097ms
+2026-12-02 16:29:56.331 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:29:56.331 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:29:56.336 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 5.7571ms
+2026-12-02 16:29:56.345 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 14.7554ms
+2026-12-02 16:30:07.070 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-02 16:30:07.278 +08:00 [INF] Now listening on: https://localhost:7167
+2026-12-02 16:30:07.280 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-02 16:30:07.326 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-02 16:30:07.328 +08:00 [INF] Hosting environment: Development
+2026-12-02 16:30:07.329 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-02 16:30:07.992 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/ - null null
+2026-12-02 16:30:08.185 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:30:08.220 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-02 16:30:08.227 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:30:08.289 +08:00 [INF] Executed ViewResult - view Index executed in 62.8731ms.
+2026-12-02 16:30:08.292 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 70.812ms
+2026-12-02 16:30:08.294 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:30:08.298 +08:00 [INF] HTTP GET / responded 200 in 124.0252 ms
+2026-12-02 16:30:08.308 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/ - 200 null text/html; charset=utf-8 331.3814ms
+2026-12-02 16:30:08.326 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:30:08.340 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:30:08.342 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 16.2987ms
+2026-12-02 16:30:08.376 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.4758ms
+2026-12-02 16:30:09.813 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:30:09.825 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:30:09.832 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:30:09.992 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Invalid column name 'FaxNo'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 43
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 44
+ClientConnectionId:64dd90e8-20e5-48ba-b470-2ee39c8a2cfe
+Error Number:207,State:1,Class:16
+2026-12-02 16:30:10.009 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:30:10.016 +08:00 [INF] Executed ViewResult - view Index executed in 7.7973ms.
+2026-12-02 16:30:10.018 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 182.3933ms
+2026-12-02 16:30:10.019 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:30:10.020 +08:00 [INF] HTTP GET /Supplier responded 200 in 196.4449 ms
+2026-12-02 16:30:10.024 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 210.5326ms
+2026-12-02 16:30:10.059 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:30:10.063 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 4.3611ms
+2026-12-02 16:30:10.065 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:30:10.084 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.4223ms
+2026-12-02 16:30:22.702 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-02 16:30:22.709 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 1.9678 ms
+2026-12-02 16:30:22.711 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 8.4755ms
+2026-12-02 16:30:22.716 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-02 16:30:22.716 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-02 16:30:22.724 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-02 16:30:22.758 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-02 16:30:22.758 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-02 16:30:22.759 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 33.6286 ms
+2026-12-02 16:30:22.760 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 38.0855 ms
+2026-12-02 16:30:22.761 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 37.8167ms
+2026-12-02 16:30:22.762 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 47.0007ms
+2026-12-02 16:31:49.442 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-02 16:31:49.596 +08:00 [INF] Now listening on: https://localhost:7167
+2026-12-02 16:31:49.597 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-02 16:31:49.643 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-02 16:31:49.643 +08:00 [INF] Hosting environment: Development
+2026-12-02 16:31:49.644 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-02 16:31:50.055 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/ - null null
+2026-12-02 16:31:50.213 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:31:50.245 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-02 16:31:50.259 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:31:50.327 +08:00 [INF] Executed ViewResult - view Index executed in 69.7637ms.
+2026-12-02 16:31:50.329 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 82.4134ms
+2026-12-02 16:31:50.330 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:31:50.333 +08:00 [INF] HTTP GET / responded 200 in 129.8956 ms
+2026-12-02 16:31:50.339 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/ - 200 null text/html; charset=utf-8 310.1034ms
+2026-12-02 16:31:50.353 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:31:50.365 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:31:50.366 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 13.227ms
+2026-12-02 16:31:50.407 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.6511ms
+2026-12-02 16:31:52.411 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:31:52.426 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:31:52.435 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:31:52.610 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Invalid column name 'FaxNo'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 44
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 45
+ClientConnectionId:739440d7-c8e0-440d-9262-bb83ed88afce
+Error Number:207,State:1,Class:16
+2026-12-02 16:31:52.628 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:31:52.634 +08:00 [INF] Executed ViewResult - view Index executed in 6.8585ms.
+2026-12-02 16:31:52.636 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 197.3206ms
+2026-12-02 16:31:52.637 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:31:52.638 +08:00 [INF] HTTP GET /Supplier responded 200 in 213.5248 ms
+2026-12-02 16:31:52.640 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 229.8495ms
+2026-12-02 16:31:52.673 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:31:52.675 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 2.8081ms
+2026-12-02 16:31:52.676 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:31:52.692 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 15.9954ms
+2026-12-02 16:33:17.705 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-02 16:33:17.879 +08:00 [INF] Now listening on: https://localhost:7167
+2026-12-02 16:33:17.881 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-02 16:33:17.934 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-02 16:33:17.935 +08:00 [INF] Hosting environment: Development
+2026-12-02 16:33:17.936 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-02 16:33:18.284 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/ - null null
+2026-12-02 16:33:18.512 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:33:18.538 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-02 16:33:18.547 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:33:18.650 +08:00 [INF] Executed ViewResult - view Index executed in 105.3481ms.
+2026-12-02 16:33:18.654 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 114.3557ms
+2026-12-02 16:33:18.655 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:33:18.659 +08:00 [INF] HTTP GET / responded 200 in 170.1010 ms
+2026-12-02 16:33:18.672 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/ - 200 null text/html; charset=utf-8 394.3865ms
+2026-12-02 16:33:18.699 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:33:18.708 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:33:18.717 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 17.9547ms
+2026-12-02 16:33:18.750 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.5451ms
+2026-12-02 16:33:20.246 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:33:20.260 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:33:20.274 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:33:20.458 +08:00 [ERR] Error loading suppliers
+System.Data.SqlClient.SqlException (0x80131904): Invalid column name 'FaxNo'.
+   at System.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__126_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 434
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 44
+   at MIS.Controllers.SupplierController.Index() in D:\MIS\MIS\MIS\Controllers\SupplierController.cs:line 45
+ClientConnectionId:d08049f9-e0fc-4cc5-8535-55aca96017e9
+Error Number:207,State:1,Class:16
+2026-12-02 16:33:20.479 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:33:20.486 +08:00 [INF] Executed ViewResult - view Index executed in 7.2757ms.
+2026-12-02 16:33:20.488 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 211.938ms
+2026-12-02 16:33:20.491 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:33:20.493 +08:00 [INF] HTTP GET /Supplier responded 200 in 236.3521 ms
+2026-12-02 16:33:20.498 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 252.2126ms
+2026-12-02 16:33:20.526 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:33:20.529 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 3.2404ms
+2026-12-02 16:33:20.531 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:33:20.547 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 16.3267ms
+2026-12-02 16:34:53.598 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-02 16:34:53.832 +08:00 [INF] Now listening on: https://localhost:7167
+2026-12-02 16:34:53.833 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-02 16:34:53.880 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-02 16:34:53.881 +08:00 [INF] Hosting environment: Development
+2026-12-02 16:34:53.882 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-02 16:34:54.510 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/ - null null
+2026-12-02 16:34:54.728 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:34:54.762 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-02 16:34:54.772 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:34:54.890 +08:00 [INF] Executed ViewResult - view Index executed in 118.6532ms.
+2026-12-02 16:34:54.893 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 129.0317ms
+2026-12-02 16:34:54.894 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-02 16:34:54.897 +08:00 [INF] HTTP GET / responded 200 in 189.4033 ms
+2026-12-02 16:34:54.914 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/ - 200 null text/html; charset=utf-8 430.1697ms
+2026-12-02 16:34:54.936 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:34:54.941 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:34:54.951 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 15.2587ms
+2026-12-02 16:34:54.976 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.8688ms
+2026-12-02 16:34:56.194 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier - null null
+2026-12-02 16:34:56.217 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:34:56.229 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-02 16:34:56.427 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-02 16:34:56.443 +08:00 [INF] Executed ViewResult - view Index executed in 16.4204ms.
+2026-12-02 16:34:56.447 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 215.5882ms
+2026-12-02 16:34:56.448 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-02 16:34:56.449 +08:00 [INF] HTTP GET /Supplier responded 200 in 235.8478 ms
+2026-12-02 16:34:56.450 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier - 200 null text/html; charset=utf-8 256.8737ms
+2026-12-02 16:34:56.500 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-02 16:34:56.502 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-02 16:34:56.503 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 4.0439ms
+2026-12-02 16:34:56.531 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 29.064ms

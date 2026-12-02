@@ -1,0 +1,49 @@
+﻿@model List<Suppliers>
+
+<h2>Suppliers</h2>
+
+@if (TempData["Error"] is string errorMsg)
+{
+    <div class="alert alert-danger">@errorMsg</div>
+}
+
+<table class="table table-striped table-bordered table-sm">
+    <thead>
+        <tr>
+            <th>Supplier Name</th>
+            <th>Trade Name</th>
+            <th>Office Address</th>
+            <th>Supplier TIN</th>
+            <th>Office Telephone</th>
+            <th>Mobile Number</th>
+            <th>Office Fax No.</th>
+            <th>Contact Person</th>
+            <th>Credit Terms</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model.Count == 0)
+        {
+            <tr>
+                <td colspan="9" class="text-center text-muted">No suppliers found.</td>
+            </tr>
+        }
+        else
+        {
+            @foreach (var s in Model)
+            {
+                <tr>
+                    <td>@s.SupplierName</td>
+                    <td>@s.TradeName</td>
+                    <td>@s.OfficeAddress</td>
+                    <td>@s.SupplierTin</td>
+                    <td>@s.OfficeTelNo</td>
+                    <td>@s.MobileNo</td>
+                    <td>@s.OfficeFaxNo</td>
+                    <td>@s.ContactPerson</td>
+                    <td>@s.CreditTerms</td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>
