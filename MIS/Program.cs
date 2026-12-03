@@ -25,6 +25,11 @@ app.UseSerilogRequestLogging();
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Home/Error");
+    app.Use(async (context, next) =>
+    {
+        context.Response.Headers.Append("Permission-Policy", "unload=(self)");
+        await next();
+    });
     // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
     app.UseHsts();
 }

@@ -1,4 +1,5 @@
 ﻿using Dapper;
+using DevExpress.Pdf.ContentGeneration.Interop;
 using Microsoft.AspNetCore.Mvc;
 using MIS.Models;
 using Serilog;
@@ -18,7 +19,12 @@ namespace MIS.Controllers
 
         //Get Suppliers
         [HttpGet]
-        public async Task<IActionResult> Index([FromQuery] int draw, [FromQuery] int start, [FromQuery] int length, [FromQuery(Name = "search[value]")] string? searchValue = null)
+        public IActionResult Index()
+        {
+            return View(); 
+        }
+
+        public async Task<IActionResult> GetSuppliers([FromQuery] int draw, [FromQuery] int start, [FromQuery] int length, [FromQuery(Name ="search[value]")] string? searchValue = null)
         {
             int pageSize = length > 0 ? length : 10;
             int offSet = start >= 0 ? start : 0;
@@ -38,7 +44,7 @@ namespace MIS.Controllers
                     SupplierName,
                     TradeName,
                     OfficeAddress,
-                    SupplierTIN,
+                    SupplierTin,
                     OfficeTelNo,
                     MobileNo,
                     OfficeFaxNo,
@@ -53,22 +59,53 @@ namespace MIS.Controllers
                 OFFSET @Offset ROWS
                 FETCH NEXT @PageSize ROWS ONLY;
             """;
-            
+
             try
             {
                 await using var conn = _connectionFactory();
                 await conn.OpenAsync();
 
-                var suppliers = (await conn.QueryAsync<Suppliers>(sql)).ToList();
-                return View(suppliers);
+                using var multi = await conn.QueryMultipleAsync(sql, new
+                {
+                    Search = search,
+                    Offset = offSet,
+                    PageSize = pageSize,
+                });
+
+                int recordsTotal = await multi.ReadFirstAsync<int>();
+                int recordsFiltered = await multi.ReadFirstAsync<int>();
+
+                var data = (await multi.ReadAsync<Suppliers>()).ToList();
+
+                var jsonData = new
+                {
+                    draw,
+                    recordsTotal,
+                    recordsFiltered,
+                    data
+                };
+                return Ok(jsonData);
+
+                //return Json(new
+                //{
+                //    draw,
+                //    recordsTotal,
+                //    recordsFiltered,
+                //    data
+                //});
+
+                //var suppliers = (await conn.QueryAsync<Suppliers>(sql)).ToList();
+                //return View(suppliers);
             }
-            catch (Exception ex)           
+            catch (Exception ex)
             {
-                Log.Error(ex, "Error loading suppliers");
+                Log.Error(ex, "Error loading suppliers for DataTables with search {Search}, start {Start}, length {Length}", search, offSet, pageSize);
                 TempData["Error"] = "Unable to load data";
                 return View(new List<Suppliers>());
 
-            }   
+            }
         }
+
+
     }
 }

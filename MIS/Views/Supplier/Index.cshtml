@@ -2,12 +2,9 @@
 
 <h2>Suppliers</h2>
 
-@if (TempData["Error"] is string errorMsg)
-{
-    <div class="alert alert-danger">@errorMsg</div>
-}
+<div id="suppliersError" class="alert alert-danger d-none"></div>
 
-<table class="table table-striped table-bordered table-sm">
+<table id="suppliersTable" class="table table-striped table-bordered table-sm w-100">
     <thead>
         <tr>
             <th>Supplier Name</th>
@@ -21,29 +18,11 @@
             <th>Credit Terms</th>
         </tr>
     </thead>
-    <tbody>
-        @if (Model.Count == 0)
-        {
-            <tr>
-                <td colspan="9" class="text-center text-muted">No suppliers found.</td>
-            </tr>
-        }
-        else
-        {
-            @foreach (var s in Model)
-            {
-                <tr>
-                    <td>@s.SupplierName</td>
-                    <td>@s.TradeName</td>
-                    <td>@s.OfficeAddress</td>
-                    <td>@s.SupplierTin</td>
-                    <td>@s.OfficeTelNo</td>
-                    <td>@s.MobileNo</td>
-                    <td>@s.OfficeFaxNo</td>
-                    <td>@s.ContactPerson</td>
-                    <td>@s.CreditTerms</td>
-                </tr>
-            }
-        }
-    </tbody>
+    <tbody></tbody>
+
 </table>
+
+@section Scripts{
+    <script src="~/js/suppliers.js"></script>
+
+}
