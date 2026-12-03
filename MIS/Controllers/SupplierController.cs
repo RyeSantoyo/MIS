@@ -18,10 +18,22 @@ namespace MIS.Controllers
 
         //Get Suppliers
         [HttpGet]
-        public async Task<IActionResult> Index()
+        public async Task<IActionResult> Index([FromQuery] int draw, [FromQuery] int start, [FromQuery] int length, [FromQuery(Name = "search[value]")] string? searchValue = null)
         {
+            int pageSize = length > 0 ? length : 10;
+            int offSet = start >= 0 ? start : 0;
+            string? search = string.IsNullOrWhiteSpace(searchValue) ? null : searchValue.Trim();
+
             const string sql = """
-                    Select Top(20)
+                Select Count(1) From dbo.Suppliers WITH(NOLOCK);
+
+                Select Count(1) From dbo.Suppliers WITH(NOLOCK)
+                Where @Search IS NULL
+                OR SupplierName LIKE '%' + @Search + '%'
+                OR SupplierTIN LIKE '%' + @Search + '%'
+                Or ContactPerson LIKE '%' + @Search + '%'
+
+                Select
                     SupplierId,
                     SupplierName,
                     TradeName,
@@ -32,10 +44,16 @@ namespace MIS.Controllers
                     OfficeFaxNo,
                     ContactPerson,
                     CreditTerms
-                From dbo.Suppliers
-                Order by SupplierName;
-                """;
-
+                From dbo.Suppliers With(NOLOCK)
+                Where @Search IS NULL
+                OR SupplierName LIKE '%' + @Search + '%'
+                OR SupplierTIN LIKE '%' + @Search + '%'
+                Or ContactPerson LIKE '%' + @Search + '%'
+                Order By SupplierName
+                OFFSET @Offset ROWS
+                FETCH NEXT @PageSize ROWS ONLY;
+            """;
+            
             try
             {
                 await using var conn = _connectionFactory();
@@ -50,7 +68,7 @@ namespace MIS.Controllers
                 TempData["Error"] = "Unable to load data";
                 return View(new List<Suppliers>());
 
-            }
+            }   
         }
     }
 }

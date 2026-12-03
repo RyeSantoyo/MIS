@@ -50,8 +50,7 @@
               "RelativeToolTip": "MIS\\Views\\Supplier\\Index.cshtml",
               "ViewState": "AgIAABEAAAAAAAAAAAAQwCsAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-02T06:58:21.416Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-02T06:58:21.416Z"
             },
             {
               "$type": "Document",
@@ -61,7 +60,7 @@
               "RelativeDocumentMoniker": "MIS\\Controllers\\SupplierController.cs",
               "ToolTip": "D:\\MIS\\MIS\\MIS\\Controllers\\SupplierController.cs",
               "RelativeToolTip": "MIS\\Controllers\\SupplierController.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAowB8AAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwBMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T06:57:57.522Z",
               "EditorCaption": ""
