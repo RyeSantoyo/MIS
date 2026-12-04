@@ -238,4 +238,4 @@ D:\MIS\MIS\MIS\obj\Debug\net8.0\MIS.genruntimeconfig.cache
 D:\MIS\MIS\MIS\obj\Debug\net8.0\ref\MIS.dll
 D:\MIS\MIS\MIS\bin\Debug\net8.0\libman.json
 D:\MIS\MIS\MIS\bin\Debug\net8.0\bundleconfig.json
-D:\MIS\MIS\MIS\obj\Debug\net8.0\swae.build.ex.cache
+D:\MIS\MIS\MIS\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

@@ -8,6 +8,14 @@
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/MIS.styles.css" asp-append-version="true" />
     <link rel="stylesheet" href="https://cdn.datatables.net/v/dt/dt-3.1.6/datatables.min.css">
+    <!--begin::Required Plugin(AdminLTE)-->
+    <link rel="stylesheet" href="~/css/adminlte.min.css" />
+    <link rel="stylesheet" href="~/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css">
+
+    <link rel="stylesheet" href="~/lib/datatables/css/rowGroup.dataTables.min.css">
+    <link rel="stylesheet" href="~/lib/fontawesome/all.min.css">
+
+    <!--end::Required Plugin(AdminLTE)-->
 </head>
 <body>
     <header>
@@ -49,6 +57,13 @@
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://cdn.datatables.net/v/dt/dt-3.1.6/datatables.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
+    <!--end::Required Plugin(Bootstrap 5)--><!--begin::Required Plugin(AdminLTE)-->
+    <script src="~/js/adminlte.min.js"></script>
+    <script src="~/lib/datatables/js/dataTables.min.js"></script>
+    <script src="~/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="~/lib/datatables/js/dataTables.rowGroup.min.js"></script>
+    <!--end::Required Plugin(AdminLTE)--><!--begin::OverlayScrollbars Configure-->
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>

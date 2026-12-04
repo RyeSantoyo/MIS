@@ -23,6 +23,7 @@ namespace MIS.Controllers
             _connectionFactory = connectionFactory;
         }
 
+        [HttpGet]
         public IActionResult Index()
         {
             return View();
