@@ -1,10 +1,8 @@
 ﻿using Dapper;
-using DevExpress.Pdf.ContentGeneration.Interop;
 using Microsoft.AspNetCore.Mvc;
 using MIS.Models;
 using Serilog;
 using System.Data.SqlClient;
-using System.Threading.Tasks;
 
 namespace MIS.Controllers
 {
@@ -106,6 +104,6 @@ namespace MIS.Controllers
             }
         }
 
-
+        
     }
 }

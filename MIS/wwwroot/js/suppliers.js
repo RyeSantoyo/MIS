@@ -1,4 +1,4 @@
-﻿
+﻿//Get Suppliers
     $(function () {
         $('#suppliersTable').DataTable({
             serverSide: true,
@@ -25,4 +25,5 @@
             ]
         })
     });
+    
     

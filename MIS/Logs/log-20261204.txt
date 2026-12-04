@@ -1,0 +1,677 @@
+2026-12-04 08:51:25.041 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-04 08:51:25.119 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-04 08:51:25.122 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-04 08:51:25.123 +08:00 [INF] Hosting environment: Development
+2026-12-04 08:51:25.124 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-04 08:51:48.281 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/ - null null
+2026-12-04 08:51:48.294 +08:00 [WRN] Failed to determine the https port for redirect.
+2026-12-04 08:51:48.306 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-04 08:51:48.332 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-04 08:51:48.343 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-04 08:51:48.395 +08:00 [INF] Executed ViewResult - view Index executed in 54.4834ms.
+2026-12-04 08:51:48.401 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 66.5144ms
+2026-12-04 08:51:48.404 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-04 08:51:48.408 +08:00 [INF] HTTP GET / responded 200 in 112.7423 ms
+2026-12-04 08:51:48.415 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/ - 200 null text/html; charset=utf-8 135.6109ms
+2026-12-04 08:51:48.420 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-04 08:51:48.420 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/MIS.styles.css?v=FajusI-Wm7kZv97m5aYImjENXbJiTOFp5k_wVaqSZKM - null null
+2026-12-04 08:51:48.420 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/jquery/dist/jquery.min.js - null null
+2026-12-04 08:51:48.421 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-04 08:51:48.421 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-04 08:51:48.424 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-04 08:51:48.438 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-04 08:51:48.438 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-04 08:51:48.438 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-04 08:51:48.438 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-04 08:51:48.439 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-04 08:51:48.439 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-04 08:51:48.441 +08:00 [INF] HTTP GET /css/site.css responded 200 in 3.6095 ms
+2026-12-04 08:51:48.442 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 7.9820 ms
+2026-12-04 08:51:48.443 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 17.6591 ms
+2026-12-04 08:51:48.444 +08:00 [INF] HTTP GET /js/site.js responded 200 in 13.1003 ms
+2026-12-04 08:51:48.444 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 16.4260 ms
+2026-12-04 08:51:48.445 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 18.5442 ms
+2026-12-04 08:51:48.447 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 23.9044ms
+2026-12-04 08:51:48.448 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 27.0988ms
+2026-12-04 08:51:48.454 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 34.531ms
+2026-12-04 08:51:48.455 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 34.2688ms
+2026-12-04 08:51:48.456 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 35.8192ms
+2026-12-04 08:51:48.457 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/MIS.styles.css?v=FajusI-Wm7kZv97m5aYImjENXbJiTOFp5k_wVaqSZKM - 200 1109 text/css 37.9226ms
+2026-12-04 08:51:48.584 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/favicon.ico - null null
+2026-12-04 08:51:48.588 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-04 08:51:48.590 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 1.8438 ms
+2026-12-04 08:51:48.591 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/favicon.ico - 200 5430 image/x-icon 6.834ms
+2026-12-04 08:51:50.031 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier - null null
+2026-12-04 08:51:50.039 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 08:51:50.041 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 08:51:50.044 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-04 08:51:50.049 +08:00 [INF] Executed ViewResult - view Index executed in 6.2512ms.
+2026-12-04 08:51:50.051 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 8.1771ms
+2026-12-04 08:51:50.053 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 08:51:50.055 +08:00 [INF] HTTP GET /Supplier responded 200 in 19.2184 ms
+2026-12-04 08:51:50.059 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier - 200 null text/html; charset=utf-8 27.8962ms
+2026-12-04 08:51:50.061 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/js/suppliers.js - null null
+2026-12-04 08:51:50.064 +08:00 [INF] Sending file. Request path: '/js/suppliers.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\suppliers.js'
+2026-12-04 08:51:50.066 +08:00 [INF] HTTP GET /js/suppliers.js responded 200 in 3.1350 ms
+2026-12-04 08:51:50.068 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/js/suppliers.js - 200 891 text/javascript 6.4666ms
+2026-12-04 08:51:50.113 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796345510110 - application/x-www-form-urlencoded; charset=UTF-8 null
+2026-12-04 08:51:50.119 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 08:51:50.129 +08:00 [INF] Route matched with {action = "GetSuppliers", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSuppliers(Int32, Int32, Int32, System.String) on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 08:51:50.338 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.Suppliers, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-04 08:51:50.385 +08:00 [INF] Executed action MIS.Controllers.SupplierController.GetSuppliers (MIS) in 251.3782ms
+2026-12-04 08:51:50.386 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 08:51:50.387 +08:00 [INF] HTTP GET /Supplier/GetSuppliers responded 200 in 268.3977 ms
+2026-12-04 08:51:50.388 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796345510110 - 200 null application/json; charset=utf-8 275.1688ms
+2026-12-04 08:51:56.221 +08:00 [INF] Application is shutting down...
+2026-12-04 13:34:54.392 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-04 13:34:54.497 +08:00 [INF] Creating key {647a11ee-fe62-46fa-a48f-ca12249ae73e} with creation date 2026-12-04 05:34:54Z, activation date 2026-12-06 03:48:03Z, and expiration date 2027-03-04 05:34:54Z.
+2026-12-04 13:34:54.513 +08:00 [INF] Writing data to file 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys\key-647a11ee-fe62-46fa-a48f-ca12249ae73e.xml'.
+2026-12-04 13:34:54.569 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-04 13:34:54.572 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-04 13:34:54.574 +08:00 [INF] Hosting environment: Development
+2026-12-04 13:34:54.574 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-04 13:35:09.599 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/ - null null
+2026-12-04 13:35:09.611 +08:00 [WRN] Failed to determine the https port for redirect.
+2026-12-04 13:35:09.626 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-04 13:35:09.652 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-04 13:35:09.666 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-04 13:35:09.729 +08:00 [INF] Executed ViewResult - view Index executed in 65.3729ms.
+2026-12-04 13:35:09.732 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 76.7482ms
+2026-12-04 13:35:09.734 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-04 13:35:09.738 +08:00 [INF] HTTP GET / responded 200 in 126.6864 ms
+2026-12-04 13:35:09.748 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/ - 200 null text/html; charset=utf-8 149.1669ms
+2026-12-04 13:35:09.783 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-04 13:35:09.783 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-04 13:35:09.787 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/MIS.styles.css?v=FajusI-Wm7kZv97m5aYImjENXbJiTOFp5k_wVaqSZKM - null null
+2026-12-04 13:35:09.787 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/jquery/dist/jquery.min.js - null null
+2026-12-04 13:35:09.790 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-04 13:35:09.790 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-04 13:35:09.797 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-04 13:35:09.797 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-04 13:35:09.797 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-04 13:35:09.799 +08:00 [INF] HTTP GET /css/site.css responded 200 in 13.0168 ms
+2026-12-04 13:35:09.800 +08:00 [INF] HTTP GET /js/site.js responded 200 in 3.8725 ms
+2026-12-04 13:35:09.801 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 11.5001 ms
+2026-12-04 13:35:09.804 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 20.5454ms
+2026-12-04 13:35:09.804 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 13.5238ms
+2026-12-04 13:35:09.805 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/MIS.styles.css?v=FajusI-Wm7kZv97m5aYImjENXbJiTOFp5k_wVaqSZKM - 200 1109 text/css 18.6947ms
+2026-12-04 13:35:09.811 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-04 13:35:09.814 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 21.5170 ms
+2026-12-04 13:35:09.815 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 28.7614ms
+2026-12-04 13:35:09.823 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-04 13:35:09.825 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 31.3369 ms
+2026-12-04 13:35:09.826 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-04 13:35:09.828 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 37.5731ms
+2026-12-04 13:35:09.829 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 40.8605 ms
+2026-12-04 13:35:09.834 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 51.0854ms
+2026-12-04 13:35:09.901 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/favicon.ico - null null
+2026-12-04 13:35:09.905 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-04 13:35:09.910 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 5.8781 ms
+2026-12-04 13:35:09.913 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/favicon.ico - 200 5430 image/x-icon 11.867ms
+2026-12-04 13:35:11.247 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier - null null
+2026-12-04 13:35:11.252 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 13:35:11.257 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 13:35:11.261 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-04 13:35:11.269 +08:00 [INF] Executed ViewResult - view Index executed in 9.9321ms.
+2026-12-04 13:35:11.272 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 13.8372ms
+2026-12-04 13:35:11.274 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 13:35:11.280 +08:00 [INF] HTTP GET /Supplier responded 200 in 29.6376 ms
+2026-12-04 13:35:11.284 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier - 200 null text/html; charset=utf-8 36.9902ms
+2026-12-04 13:35:11.328 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/js/suppliers.js - null null
+2026-12-04 13:35:11.331 +08:00 [INF] Sending file. Request path: '/js/suppliers.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\suppliers.js'
+2026-12-04 13:35:11.332 +08:00 [INF] HTTP GET /js/suppliers.js responded 200 in 1.6276 ms
+2026-12-04 13:35:11.334 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/js/suppliers.js - 200 912 text/javascript 5.4049ms
+2026-12-04 13:35:11.394 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796362511377 - application/x-www-form-urlencoded; charset=UTF-8 null
+2026-12-04 13:35:11.399 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 13:35:11.422 +08:00 [INF] Route matched with {action = "GetSuppliers", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSuppliers(Int32, Int32, Int32, System.String) on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 13:35:11.914 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.Suppliers, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-04 13:35:11.978 +08:00 [INF] Executed action MIS.Controllers.SupplierController.GetSuppliers (MIS) in 553.0515ms
+2026-12-04 13:35:11.979 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 13:35:11.980 +08:00 [INF] HTTP GET /Supplier/GetSuppliers responded 200 in 582.9903 ms
+2026-12-04 13:35:11.981 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796362511377 - 200 null application/json; charset=utf-8 586.8314ms
+2026-12-04 13:35:16.677 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/PurchaseOrder - null null
+2026-12-04 13:35:16.682 +08:00 [ERR] HTTP GET /PurchaseOrder responded 500 in 1.5059 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+MIS.Controllers.PurchaseOrderController.Index (MIS)
+MIS.Controllers.PurchaseOrderController.Error (MIS)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.Select(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-12-04 13:35:16.698 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+MIS.Controllers.PurchaseOrderController.Index (MIS)
+MIS.Controllers.PurchaseOrderController.Error (MIS)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.Select(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-12-04 13:35:16.731 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/PurchaseOrder - 500 null text/html; charset=utf-8 54.0745ms
+2026-12-04 13:35:47.514 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/GetPurchaseOrder - null null
+2026-12-04 13:35:47.516 +08:00 [INF] HTTP GET /GetPurchaseOrder responded 404 in 0.3959 ms
+2026-12-04 13:35:47.519 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/GetPurchaseOrder - 404 0 null 4.3795ms
+2026-12-04 13:35:47.528 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/GetPurchaseOrder, Response status code: 404
+2026-12-04 13:36:36.165 +08:00 [INF] Application is shutting down...
+2026-12-04 13:36:44.781 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-04 13:36:44.843 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-04 13:36:44.846 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-04 13:36:44.847 +08:00 [INF] Hosting environment: Development
+2026-12-04 13:36:44.847 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-04 13:36:55.750 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/ - null null
+2026-12-04 13:36:55.760 +08:00 [WRN] Failed to determine the https port for redirect.
+2026-12-04 13:36:55.777 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-04 13:36:55.798 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-04 13:36:55.811 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-04 13:36:55.861 +08:00 [INF] Executed ViewResult - view Index executed in 51.5901ms.
+2026-12-04 13:36:55.865 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 64.7202ms
+2026-12-04 13:36:55.868 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-04 13:36:55.873 +08:00 [INF] HTTP GET / responded 200 in 111.2075 ms
+2026-12-04 13:36:55.880 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/ - 200 null text/html; charset=utf-8 130.5869ms
+2026-12-04 13:36:57.527 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier - null null
+2026-12-04 13:36:57.530 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 13:36:57.533 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 13:36:57.540 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-04 13:36:57.554 +08:00 [INF] Executed ViewResult - view Index executed in 16.0393ms.
+2026-12-04 13:36:57.557 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 19.9072ms
+2026-12-04 13:36:57.559 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 13:36:57.561 +08:00 [INF] HTTP GET /Supplier responded 200 in 31.4358 ms
+2026-12-04 13:36:57.564 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier - 200 null text/html; charset=utf-8 37.0775ms
+2026-12-04 13:36:57.634 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796362617629 - application/x-www-form-urlencoded; charset=UTF-8 null
+2026-12-04 13:36:57.642 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 13:36:57.659 +08:00 [INF] Route matched with {action = "GetSuppliers", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSuppliers(Int32, Int32, Int32, System.String) on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 13:36:57.845 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.Suppliers, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-04 13:36:57.899 +08:00 [INF] Executed action MIS.Controllers.SupplierController.GetSuppliers (MIS) in 238.6525ms
+2026-12-04 13:36:57.901 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 13:36:57.903 +08:00 [INF] HTTP GET /Supplier/GetSuppliers responded 200 in 262.9713 ms
+2026-12-04 13:36:57.905 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796362617629 - 200 null application/json; charset=utf-8 270.884ms
+2026-12-04 13:37:02.564 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier - null null
+2026-12-04 13:37:02.568 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 13:37:02.572 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 13:37:02.577 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-04 13:37:02.581 +08:00 [INF] Executed ViewResult - view Index executed in 4.832ms.
+2026-12-04 13:37:02.583 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 6.8747ms
+2026-12-04 13:37:02.584 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 13:37:02.585 +08:00 [INF] HTTP GET /Supplier responded 200 in 17.0771 ms
+2026-12-04 13:37:02.587 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier - 200 null text/html; charset=utf-8 23.0212ms
+2026-12-04 13:37:02.643 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796362622639 - application/x-www-form-urlencoded; charset=UTF-8 null
+2026-12-04 13:37:02.647 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 13:37:02.648 +08:00 [INF] Route matched with {action = "GetSuppliers", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSuppliers(Int32, Int32, Int32, System.String) on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 13:37:02.665 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.Suppliers, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-04 13:37:02.667 +08:00 [INF] Executed action MIS.Controllers.SupplierController.GetSuppliers (MIS) in 17.26ms
+2026-12-04 13:37:02.668 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 13:37:02.669 +08:00 [INF] HTTP GET /Supplier/GetSuppliers responded 200 in 23.2679 ms
+2026-12-04 13:37:02.671 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796362622639 - 200 null application/json; charset=utf-8 28.0571ms
+2026-12-04 13:37:07.067 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/PurchaseOrder - null null
+2026-12-04 13:37:07.069 +08:00 [ERR] HTTP GET /PurchaseOrder responded 500 in 0.4790 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+MIS.Controllers.PurchaseOrderController.Index (MIS)
+MIS.Controllers.PurchaseOrderController.Error (MIS)
+MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.Select(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-12-04 13:37:07.083 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+MIS.Controllers.PurchaseOrderController.Index (MIS)
+MIS.Controllers.PurchaseOrderController.Error (MIS)
+MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.Select(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-12-04 13:37:07.109 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/PurchaseOrder - 500 null text/html; charset=utf-8 42.2164ms
+2026-12-04 13:37:33.572 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:37:33.588 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 1.8387 ms
+2026-12-04 13:37:33.590 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 18.4822ms
+2026-12-04 13:37:33.593 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:37:43.404 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/PurchaseOrder - null null
+2026-12-04 13:37:43.408 +08:00 [ERR] HTTP GET /PurchaseOrder responded 500 in 0.3171 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+MIS.Controllers.PurchaseOrderController.Index (MIS)
+MIS.Controllers.PurchaseOrderController.Error (MIS)
+MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.Select(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-12-04 13:37:43.410 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+MIS.Controllers.PurchaseOrderController.Index (MIS)
+MIS.Controllers.PurchaseOrderController.Error (MIS)
+MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.Select(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-12-04 13:37:43.414 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/PurchaseOrder - 500 null text/html; charset=utf-8 10.4794ms
+2026-12-04 13:37:43.503 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:37:43.506 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.5627 ms
+2026-12-04 13:37:43.509 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 5.6485ms
+2026-12-04 13:37:43.512 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:37:43.536 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/favicon.ico - null null
+2026-12-04 13:37:43.547 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-04 13:37:43.549 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 10.4690 ms
+2026-12-04 13:37:43.551 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/favicon.ico - 200 5430 image/x-icon 14.6293ms
+2026-12-04 13:38:57.685 +08:00 [INF] Application is shutting down...
+2026-12-04 13:39:04.445 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-04 13:39:04.564 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-04 13:39:04.568 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-04 13:39:04.570 +08:00 [INF] Hosting environment: Development
+2026-12-04 13:39:04.571 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-04 13:39:05.842 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:39:05.842 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-04 13:39:05.842 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-04 13:39:05.864 +08:00 [WRN] Failed to determine the https port for redirect.
+2026-12-04 13:39:05.891 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 28.3656 ms
+2026-12-04 13:39:05.901 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 61.4959ms
+2026-12-04 13:39:05.914 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:39:05.918 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-04 13:39:05.918 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-04 13:39:05.918 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:39:05.921 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 60.7034 ms
+2026-12-04 13:39:05.924 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 63.0566 ms
+2026-12-04 13:39:05.932 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 2.5744 ms
+2026-12-04 13:39:05.932 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 93.5211ms
+2026-12-04 13:39:05.932 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 93.85ms
+2026-12-04 13:39:05.934 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 15.784ms
+2026-12-04 13:39:05.977 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:39:06.792 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier - null null
+2026-12-04 13:39:06.800 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 13:39:06.847 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 13:39:06.865 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-04 13:39:06.959 +08:00 [INF] Executed ViewResult - view Index executed in 92.194ms.
+2026-12-04 13:39:06.963 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 108.5715ms
+2026-12-04 13:39:06.964 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 13:39:06.968 +08:00 [INF] HTTP GET /Supplier responded 200 in 171.6593 ms
+2026-12-04 13:39:06.974 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier - 200 null text/html; charset=utf-8 182.0542ms
+2026-12-04 13:39:07.037 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:39:07.040 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-04 13:39:07.040 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-04 13:39:07.050 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/MIS.styles.css?v=FajusI-Wm7kZv97m5aYImjENXbJiTOFp5k_wVaqSZKM - null null
+2026-12-04 13:39:07.050 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/jquery/dist/jquery.min.js - null null
+2026-12-04 13:39:07.056 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.5020 ms
+2026-12-04 13:39:07.057 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-04 13:39:07.067 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-04 13:39:07.072 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-04 13:39:07.075 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-04 13:39:07.082 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-04 13:39:07.084 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 45.9077ms
+2026-12-04 13:39:07.102 +08:00 [INF] HTTP GET /css/site.css responded 200 in 40.6634 ms
+2026-12-04 13:39:07.103 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 31.9708 ms
+2026-12-04 13:39:07.105 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 35.0101 ms
+2026-12-04 13:39:07.112 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-04 13:39:07.131 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 53.2353 ms
+2026-12-04 13:39:07.134 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:39:07.136 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 95.4624ms
+2026-12-04 13:39:07.142 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/MIS.styles.css?v=FajusI-Wm7kZv97m5aYImjENXbJiTOFp5k_wVaqSZKM - 200 1109 text/css 91.6278ms
+2026-12-04 13:39:07.143 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 102.8881ms
+2026-12-04 13:39:07.144 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 45.7216 ms
+2026-12-04 13:39:07.148 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 97.9518ms
+2026-12-04 13:39:07.153 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-04 13:39:07.159 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/js/suppliers.js - null null
+2026-12-04 13:39:07.177 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 118.9395ms
+2026-12-04 13:39:07.182 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-04 13:39:07.184 +08:00 [INF] Sending file. Request path: '/js/suppliers.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\suppliers.js'
+2026-12-04 13:39:07.191 +08:00 [INF] HTTP GET /js/site.js responded 200 in 10.1994 ms
+2026-12-04 13:39:07.192 +08:00 [INF] HTTP GET /js/suppliers.js responded 200 in 9.2718 ms
+2026-12-04 13:39:07.198 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 44.1798ms
+2026-12-04 13:39:07.198 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/js/suppliers.js - 200 912 text/javascript 39.7959ms
+2026-12-04 13:39:07.211 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-04 13:39:07.219 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-04 13:39:07.228 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 13.8887 ms
+2026-12-04 13:39:07.235 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 24.7238ms
+2026-12-04 13:39:07.252 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-04 13:39:07.262 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796362747249 - application/x-www-form-urlencoded; charset=UTF-8 null
+2026-12-04 13:39:07.271 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-04 13:39:07.279 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 13:39:07.280 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 22.6103 ms
+2026-12-04 13:39:07.308 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 56.5176ms
+2026-12-04 13:39:07.326 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/favicon.ico - null null
+2026-12-04 13:39:07.330 +08:00 [INF] Route matched with {action = "GetSuppliers", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSuppliers(Int32, Int32, Int32, System.String) on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 13:39:07.332 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-04 13:39:07.333 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 3.0846 ms
+2026-12-04 13:39:07.335 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/favicon.ico - 200 5430 image/x-icon 8.28ms
+2026-12-04 13:39:07.649 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.Suppliers, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-04 13:39:07.749 +08:00 [INF] Executed action MIS.Controllers.SupplierController.GetSuppliers (MIS) in 416.4972ms
+2026-12-04 13:39:07.751 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 13:39:07.753 +08:00 [INF] HTTP GET /Supplier/GetSuppliers responded 200 in 474.2284 ms
+2026-12-04 13:39:07.755 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796362747249 - 200 null application/json; charset=utf-8 495.0816ms
+2026-12-04 13:39:13.633 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/PurchaseOrder - null null
+2026-12-04 13:39:13.638 +08:00 [ERR] HTTP GET /PurchaseOrder responded 500 in 1.0754 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+MIS.Controllers.PurchaseOrderController.Index (MIS)
+MIS.Controllers.PurchaseOrderController.Error (MIS)
+MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.Select(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-12-04 13:39:13.655 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+MIS.Controllers.PurchaseOrderController.Index (MIS)
+MIS.Controllers.PurchaseOrderController.Error (MIS)
+MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.Select(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-12-04 13:39:13.680 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/PurchaseOrder - 500 null text/html; charset=utf-8 46.5202ms
+2026-12-04 13:39:13.741 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:39:13.743 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.4563 ms
+2026-12-04 13:39:13.745 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 4.1966ms
+2026-12-04 13:39:13.748 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:39:19.080 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/GetPurchaseOrder - null null
+2026-12-04 13:39:19.085 +08:00 [INF] HTTP GET /GetPurchaseOrder responded 404 in 0.2293 ms
+2026-12-04 13:39:19.088 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/GetPurchaseOrder - 404 0 null 7.1295ms
+2026-12-04 13:39:19.093 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/GetPurchaseOrder, Response status code: 404
+2026-12-04 13:39:22.966 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/GetSupplier - null null
+2026-12-04 13:39:22.969 +08:00 [INF] HTTP GET /GetSupplier responded 404 in 0.0801 ms
+2026-12-04 13:39:22.972 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/GetSupplier - 404 0 null 5.5898ms
+2026-12-04 13:39:22.976 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/GetSupplier, Response status code: 404
+2026-12-04 13:39:24.649 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/GetSupplier - null null
+2026-12-04 13:39:24.652 +08:00 [INF] HTTP GET /GetSupplier responded 404 in 0.1767 ms
+2026-12-04 13:39:24.654 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/GetSupplier - 404 0 null 4.1965ms
+2026-12-04 13:39:24.664 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/GetSupplier, Response status code: 404
+2026-12-04 13:39:31.059 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier - null null
+2026-12-04 13:39:31.063 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 13:39:31.065 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 13:39:31.068 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-04 13:39:31.078 +08:00 [INF] Executed ViewResult - view Index executed in 11.2035ms.
+2026-12-04 13:39:31.080 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 13.534ms
+2026-12-04 13:39:31.081 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 13:39:31.082 +08:00 [INF] HTTP GET /Supplier responded 200 in 19.0443 ms
+2026-12-04 13:39:31.084 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier - 200 null text/html; charset=utf-8 24.1449ms
+2026-12-04 13:39:31.149 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-04 13:39:31.150 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-04 13:39:31.151 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/MIS.styles.css?v=FajusI-Wm7kZv97m5aYImjENXbJiTOFp5k_wVaqSZKM - null null
+2026-12-04 13:39:31.160 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-04 13:39:31.159 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-04 13:39:31.160 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/jquery/dist/jquery.min.js - null null
+2026-12-04 13:39:31.159 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-04 13:39:31.161 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-04 13:39:31.162 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-04 13:39:31.164 +08:00 [INF] HTTP GET /css/site.css responded 200 in 8.7901 ms
+2026-12-04 13:39:31.164 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-04 13:39:31.167 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 14.0463 ms
+2026-12-04 13:39:31.168 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-04 13:39:31.172 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 11.4808 ms
+2026-12-04 13:39:31.172 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-04 13:39:31.173 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 22.9359ms
+2026-12-04 13:39:31.174 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 11.7402 ms
+2026-12-04 13:39:31.177 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 27.6602ms
+2026-12-04 13:39:31.178 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 12.5740 ms
+2026-12-04 13:39:31.182 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/MIS.styles.css?v=FajusI-Wm7kZv97m5aYImjENXbJiTOFp5k_wVaqSZKM - 200 1109 text/css 30.5864ms
+2026-12-04 13:39:31.187 +08:00 [INF] HTTP GET /js/site.js responded 200 in 15.5318 ms
+2026-12-04 13:39:31.190 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/js/suppliers.js - null null
+2026-12-04 13:39:31.191 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 31.1526ms
+2026-12-04 13:39:31.195 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 34.7646ms
+2026-12-04 13:39:31.198 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 37.0483ms
+2026-12-04 13:39:31.202 +08:00 [INF] Sending file. Request path: '/js/suppliers.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\suppliers.js'
+2026-12-04 13:39:31.204 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:39:31.226 +08:00 [INF] HTTP GET /js/suppliers.js responded 200 in 15.0686 ms
+2026-12-04 13:39:31.249 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 1.6007 ms
+2026-12-04 13:39:31.252 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/js/suppliers.js - 200 912 text/javascript 61.2948ms
+2026-12-04 13:39:31.258 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 53.8762ms
+2026-12-04 13:39:31.269 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:39:31.329 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-04 13:39:31.334 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-04 13:39:31.336 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 4.4718 ms
+2026-12-04 13:39:31.341 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 11.8703ms
+2026-12-04 13:39:31.349 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-04 13:39:31.355 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-04 13:39:31.356 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 4.5096 ms
+2026-12-04 13:39:31.358 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 9.0639ms
+2026-12-04 13:39:31.366 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796362771357 - application/x-www-form-urlencoded; charset=UTF-8 null
+2026-12-04 13:39:31.380 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 13:39:31.383 +08:00 [INF] Route matched with {action = "GetSuppliers", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSuppliers(Int32, Int32, Int32, System.String) on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 13:39:31.410 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.Suppliers, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-04 13:39:31.415 +08:00 [INF] Executed action MIS.Controllers.SupplierController.GetSuppliers (MIS) in 24.3558ms
+2026-12-04 13:39:31.418 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 13:39:31.421 +08:00 [INF] HTTP GET /Supplier/GetSuppliers responded 200 in 43.6649 ms
+2026-12-04 13:39:31.424 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796362771357 - 200 null application/json; charset=utf-8 57.163ms
+2026-12-04 13:40:14.790 +08:00 [INF] Application is shutting down...
+2026-12-04 13:40:21.390 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-04 13:40:21.455 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-04 13:40:21.458 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-04 13:40:21.459 +08:00 [INF] Hosting environment: Development
+2026-12-04 13:40:21.459 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-04 13:40:23.412 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier - null null
+2026-12-04 13:40:23.423 +08:00 [WRN] Failed to determine the https port for redirect.
+2026-12-04 13:40:23.435 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 13:40:23.464 +08:00 [INF] Route matched with {action = "Index", controller = "Supplier"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 13:40:23.480 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-04 13:40:23.549 +08:00 [INF] Executed ViewResult - view Index executed in 71.6114ms.
+2026-12-04 13:40:23.555 +08:00 [INF] Executed action MIS.Controllers.SupplierController.Index (MIS) in 88.8414ms
+2026-12-04 13:40:23.558 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.Index (MIS)'
+2026-12-04 13:40:23.562 +08:00 [INF] HTTP GET /Supplier responded 200 in 140.5392 ms
+2026-12-04 13:40:23.571 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier - 200 null text/html; charset=utf-8 159.2691ms
+2026-12-04 13:40:23.665 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-04 13:40:23.669 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:40:23.674 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-04 13:40:23.675 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/MIS.styles.css?v=FajusI-Wm7kZv97m5aYImjENXbJiTOFp5k_wVaqSZKM - null null
+2026-12-04 13:40:23.679 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/jquery/dist/jquery.min.js - null null
+2026-12-04 13:40:23.684 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-04 13:40:23.685 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 3.5319 ms
+2026-12-04 13:40:23.739 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-04 13:40:23.741 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-04 13:40:23.843 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-04 13:40:23.859 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-04 13:40:23.894 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-04 13:40:23.895 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 225.4846ms
+2026-12-04 13:40:23.899 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 218.3022 ms
+2026-12-04 13:40:23.918 +08:00 [INF] HTTP GET /css/site.css responded 200 in 187.1249 ms
+2026-12-04 13:40:23.925 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 84.1712 ms
+2026-12-04 13:40:23.928 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 84.6924 ms
+2026-12-04 13:40:23.934 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 42.0107 ms
+2026-12-04 13:40:23.940 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:40:23.947 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 282.881ms
+2026-12-04 13:40:23.953 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 278.3013ms
+2026-12-04 13:40:23.955 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/MIS.styles.css?v=FajusI-Wm7kZv97m5aYImjENXbJiTOFp5k_wVaqSZKM - 200 1109 text/css 279.5408ms
+2026-12-04 13:40:23.960 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 280.8114ms
+2026-12-04 13:40:23.962 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 277.3744ms
+2026-12-04 13:40:23.973 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/js/suppliers.js - null null
+2026-12-04 13:40:23.978 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-12-04 13:40:24.001 +08:00 [INF] Sending file. Request path: '/js/suppliers.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\suppliers.js'
+2026-12-04 13:40:24.004 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-04 13:40:24.005 +08:00 [INF] HTTP GET /js/suppliers.js responded 200 in 6.7062 ms
+2026-12-04 13:40:24.012 +08:00 [INF] HTTP GET /js/site.js responded 200 in 10.0790 ms
+2026-12-04 13:40:24.020 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-04 13:40:24.021 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/js/suppliers.js - 200 912 text/javascript 47.9834ms
+2026-12-04 13:40:24.026 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 47.8762ms
+2026-12-04 13:40:24.036 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-04 13:40:24.055 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 25.8777 ms
+2026-12-04 13:40:24.038 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-04 13:40:24.058 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 37.6433ms
+2026-12-04 13:40:24.065 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-04 13:40:24.074 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 14.6984 ms
+2026-12-04 13:40:24.077 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 38.8436ms
+2026-12-04 13:40:24.307 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796362824291 - application/x-www-form-urlencoded; charset=UTF-8 null
+2026-12-04 13:40:24.357 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/favicon.ico - null null
+2026-12-04 13:40:24.380 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 13:40:24.383 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-04 13:40:24.394 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 12.8042 ms
+2026-12-04 13:40:24.402 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/favicon.ico - 200 5430 image/x-icon 41.9649ms
+2026-12-04 13:40:24.420 +08:00 [INF] Route matched with {action = "GetSuppliers", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSuppliers(Int32, Int32, Int32, System.String) on controller MIS.Controllers.SupplierController (MIS).
+2026-12-04 13:40:24.693 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.Suppliers, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-04 13:40:24.765 +08:00 [INF] Executed action MIS.Controllers.SupplierController.GetSuppliers (MIS) in 340.6738ms
+2026-12-04 13:40:24.768 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-04 13:40:24.769 +08:00 [INF] HTTP GET /Supplier/GetSuppliers responded 200 in 389.6061 ms
+2026-12-04 13:40:24.771 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/Supplier/GetSuppliers?draw=1&columns%5B0%5D%5Bdata%5D=supplierName&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=tradeName&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=officeAddress&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierTin&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=officeTelNo&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=mobileNo&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=officeFaxNo&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=true&columns%5B6%5D%5Borderable%5D=true&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B7%5D%5Bdata%5D=contactPerson&columns%5B7%5D%5Bname%5D=&columns%5B7%5D%5Bsearchable%5D=true&columns%5B7%5D%5Borderable%5D=true&columns%5B7%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B7%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B8%5D%5Bdata%5D=creditTerms&columns%5B8%5D%5Bname%5D=&columns%5B8%5D%5Bsearchable%5D=true&columns%5B8%5D%5Borderable%5D=true&columns%5B8%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B8%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&order%5B0%5D%5Bname%5D=&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1796362824291 - 200 null application/json; charset=utf-8 464.2401ms
+2026-12-04 13:40:28.670 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/PurchaseOrder - null null
+2026-12-04 13:40:28.672 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-04 13:40:28.680 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-04 13:40:28.713 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-04 13:40:28.729 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 46.9261ms
+2026-12-04 13:40:28.730 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-04 13:40:28.731 +08:00 [INF] HTTP GET /PurchaseOrder responded 200 in 58.7020 ms
+2026-12-04 13:40:28.732 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/PurchaseOrder - 200 null application/json; charset=utf-8 62.2651ms
+2026-12-04 13:40:28.781 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:40:28.783 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.2847 ms
+2026-12-04 13:40:28.784 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 3.4759ms
+2026-12-04 13:40:28.787 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:40:38.704 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/PurchaseOrder - null null
+2026-12-04 13:40:38.710 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-04 13:40:38.713 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-04 13:40:39.706 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-04 13:40:39.707 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 988.8609ms
+2026-12-04 13:40:39.708 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-04 13:40:39.709 +08:00 [INF] HTTP GET /PurchaseOrder responded 200 in 999.9036 ms
+2026-12-04 13:40:39.712 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/PurchaseOrder - 200 null application/json; charset=utf-8 1008.6945ms
+2026-12-04 13:40:39.772 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:40:39.776 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.7816 ms
+2026-12-04 13:40:39.779 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 6.6369ms
+2026-12-04 13:40:39.782 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:40:39.822 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/favicon.ico - null null
+2026-12-04 13:40:39.835 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-04 13:40:39.845 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 17.2190 ms
+2026-12-04 13:40:39.848 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/favicon.ico - 200 5430 image/x-icon 25.5853ms
+2026-12-04 13:40:41.976 +08:00 [INF] Application is shutting down...
+2026-12-04 13:40:48.434 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-04 13:40:48.493 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-04 13:40:48.496 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-04 13:40:48.496 +08:00 [INF] Hosting environment: Development
+2026-12-04 13:40:48.497 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-04 13:40:51.209 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/PurchaseOrder - null null
+2026-12-04 13:40:51.218 +08:00 [WRN] Failed to determine the https port for redirect.
+2026-12-04 13:40:51.232 +08:00 [ERR] HTTP GET /PurchaseOrder responded 500 in 15.0033 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+MIS.Controllers.PurchaseOrderController.Index (MIS)
+MIS.Controllers.PurchaseOrderController.Error (MIS)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.Select(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-12-04 13:40:51.243 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+MIS.Controllers.PurchaseOrderController.Index (MIS)
+MIS.Controllers.PurchaseOrderController.Error (MIS)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.Select(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-12-04 13:40:51.268 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/PurchaseOrder - 500 null text/html; charset=utf-8 60.024ms
+2026-12-04 13:40:51.319 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:40:51.327 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 4.2643 ms
+2026-12-04 13:40:51.330 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 10.9845ms
+2026-12-04 13:40:51.335 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:40:51.375 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/favicon.ico - null null
+2026-12-04 13:40:51.395 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-04 13:40:51.396 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 16.1050 ms
+2026-12-04 13:40:51.398 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/favicon.ico - 200 5430 image/x-icon 22.8433ms
+2026-12-04 13:41:00.582 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/PurchaseOrder/GetPurchaseOrder - null null
+2026-12-04 13:41:00.587 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrder responded 404 in 0.9770 ms
+2026-12-04 13:41:00.592 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/PurchaseOrder/GetPurchaseOrder - 404 0 null 9.5802ms
+2026-12-04 13:41:00.596 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/PurchaseOrder/GetPurchaseOrder, Response status code: 404
+2026-12-04 13:41:09.759 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/PurchaseOrder/GetPurchaseOrders - null null
+2026-12-04 13:41:09.763 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-04 13:41:09.824 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-04 13:41:10.029 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-04 13:41:10.100 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 269.1571ms
+2026-12-04 13:41:10.104 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-04 13:41:10.108 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 346.3361 ms
+2026-12-04 13:41:10.193 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:41:10.238 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/PurchaseOrder/GetPurchaseOrders - 200 null application/json; charset=utf-8 478.4302ms
+2026-12-04 13:41:10.241 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.6636 ms
+2026-12-04 13:41:10.250 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 56.97ms
+2026-12-04 13:41:10.262 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:42:39.884 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/PurchaseOrder/GetPurchaseOrders - null null
+2026-12-04 13:42:39.893 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-04 13:42:39.895 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-04 13:42:39.919 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-04 13:42:39.923 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 25.9888ms
+2026-12-04 13:42:39.925 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-04 13:42:39.933 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 41.3044 ms
+2026-12-04 13:42:39.939 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/PurchaseOrder/GetPurchaseOrders - 200 null application/json; charset=utf-8 55.0075ms
+2026-12-04 13:42:40.021 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:42:40.024 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.4232 ms
+2026-12-04 13:42:40.026 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 5.3493ms
+2026-12-04 13:42:40.031 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:42:40.072 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/favicon.ico - null null
+2026-12-04 13:42:40.080 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-04 13:42:40.085 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 8.0479 ms
+2026-12-04 13:42:40.092 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/favicon.ico - 200 5430 image/x-icon 19.916ms
+2026-12-04 13:42:49.421 +08:00 [INF] Application is shutting down...
+2026-12-04 13:42:55.467 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-04 13:42:55.532 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-04 13:42:55.535 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-04 13:42:55.536 +08:00 [INF] Hosting environment: Development
+2026-12-04 13:42:55.536 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-04 13:42:56.918 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/PurchaseOrder/GetPurchaseOrders - null null
+2026-12-04 13:42:56.930 +08:00 [WRN] Failed to determine the https port for redirect.
+2026-12-04 13:42:56.949 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-04 13:42:56.980 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-04 13:42:57.173 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-04 13:42:57.233 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 248.6243ms
+2026-12-04 13:42:57.237 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-04 13:42:57.242 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 311.2371 ms
+2026-12-04 13:42:57.252 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/PurchaseOrder/GetPurchaseOrders - 200 null application/json; charset=utf-8 334.979ms
+2026-12-04 13:42:57.285 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-04 13:42:57.319 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 3.9214 ms
+2026-12-04 13:42:57.333 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 49.2073ms
+2026-12-04 13:42:57.344 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5218/favicon.ico - null null
+2026-12-04 13:42:57.365 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5218/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-04 13:42:57.400 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-04 13:42:57.406 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 29.4185 ms
+2026-12-04 13:42:57.411 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5218/favicon.ico - 200 5430 image/x-icon 66.7455ms
+2026-12-04 13:43:36.136 +08:00 [INF] Application is shutting down...
