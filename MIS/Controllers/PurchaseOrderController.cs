@@ -53,6 +53,8 @@ namespace MIS.Controllers
                     PurchaseId,
                     Pono,
                     PODate,
+                    POkey,
+                    Remarks,
                     SupplierId,
                     SupplierName,
                     SupplierAddress,
@@ -63,6 +65,7 @@ namespace MIS.Controllers
                     Where @Search IS NULL
                     Or Pono LIKE '%' + @Search + '%'
                     Or SupplierName LIKE '%' + @Search + '%'
+                    Or Pokey Like '%' + @Search + '%'
                     Order By PODate DESC
                     OFFSET @Offset ROWS
                     Fetch NEXT @PageSize ROWS ONLY;
