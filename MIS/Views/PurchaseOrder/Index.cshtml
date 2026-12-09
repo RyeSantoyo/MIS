@@ -1,4 +1,4 @@
-﻿
+﻿<script src="~/js/purchaseorder.js"></script>
 <style>
     body {
         background-color: #f5f7fb;
@@ -192,17 +192,16 @@
                         View, edit, print, or delete existing purchase orders.
                     </div>
                 </div>
-                <div class="action-bar-left">
-                    <span class="status-badge">
-                        <i class="bi bi-circle-fill" style="font-size: 6px;"></i>
-                        Purchasing System
-                    </span>
+                            <div class="action-bar-left">
+                <span class="status-badge">
+                    <i class="bi bi-circle-fill" style="font-size: 6px;"></i>
+                    Purchasing System
+                </span>
 
-                    <button type="button" class="btn btn-primary btn-modern" onclick="addNewPo()">
-                        <i class="bi bi-plus-lg"></i>
-                        Add New Purchase Order
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#createPoModal">
+                        + Create Purchase Order
                     </button>
-                </div>
+            </div>
 
                 <button type="button" class="btn btn-outline-secondary btn-modern" onclick="refreshTable()">
                     <i class="bi bi-arrow-clockwise"></i>
@@ -232,6 +231,141 @@
                     <tbody></tbody>
                 </table>
             </div>
+        </div>
+    </div>
+</div>
+
+<!-- Create Purchase Order Modal -->
+<div class="modal fade" id="createPoModal" tabindex="-1" aria-labelledby="createPoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable">
+        <div class="modal-content">
+            <form id="createPoForm" method="post" asp-controller="PurchaseOrders" asp-action="Create">
+                @Html.AntiForgeryToken()
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="createPoModalLabel">Create Purchase Order</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <!-- 1. Supplier Information -->
+                    <h6 class="fw-bold border-bottom pb-2 mb-3">Supplier Information</h6>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <label for="SupplierId" class="form-label">Supplier Name <span class="text-danger">*</span></label>
+                            <select id="SupplierId" name="SupplierId" class="form-select" required>
+                                <option value="">-- Select Supplier --</option>
+                            </select>
+                            <input type="hidden" id="SupplierName" name="SupplierName" />
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="AttentionTo" class="form-label">Attention To</label>
+                            <input type="text" id="AttentionTo" name="AttentionTo" class="form-control" placeholder="Contact person" />
+                        </div>
+
+                        <div class="col-md-12">
+                            <label for="SupplierAddress" class="form-label">Supplier Address</label>
+                            <input type="text" id="SupplierAddress" name="SupplierAddress" class="form-control" readonly />
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="RequestedBy" class="form-label">Requested By</label>
+                            <input type="text" id="RequestedBy" name="RequestedBy" class="form-control" />
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="RequisitionNo" class="form-label">Requisition No.</label>
+                            <input type="text" id="RequisitionNo" name="RequisitionNo" class="form-control" />
+                        </div>
+                    </div>
+
+                    <!-- 2. PO Details -->
+                    <h6 class="fw-bold border-bottom pb-2 mb-3">Details</h6>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-4">
+                            <label for="PoNumber" class="form-label">PO Number <span class="text-danger">*</span></label>
+                            <input type="text" id="PoNumber" name="PoNumber" class="form-control" required />
+                        </div>
+
+                        <div class="col-md-4">
+                            <label for="PoDate" class="form-label">PO Date <span class="text-danger">*</span></label>
+                            <input type="date" id="PoDate" name="PoDate" class="form-control" required />
+                        </div>
+
+                        <div class="col-md-4">
+                            <label for="DeliveryDate" class="form-label">Delivery Date</label>
+                            <input type="date" id="DeliveryDate" name="DeliveryDate" class="form-control" />
+                        </div>
+
+                        <div class="col-md-4">
+                            <label for="Terms" class="form-label">Terms</label>
+                            <input type="text" id="Terms" name="Terms" class="form-control" placeholder="e.g., Net 30 / COD" />
+                        </div>
+
+                        <div class="col-md-4">
+                            <label for="PaymentTerms" class="form-label">Payment Terms</label>
+                            <input type="text" id="PaymentTerms" name="PaymentTerms" class="form-control" placeholder="e.g., Check / Bank Transfer" />
+                        </div>
+
+                        <div class="col-md-4">
+                            <label for="Delivery" class="form-label">Delivery</label>
+                            <input type="text" id="Delivery" name="Delivery" class="form-control" placeholder="Delivery instructions or method" />
+                        </div>
+
+                        <div class="col-md-4">
+                            <label for="TotalAmount" class="form-label">Total Amount</label>
+                            <input type="number" step="0.01" min="0" id="TotalAmount" name="TotalAmount" class="form-control text-end" value="0.00" readonly />
+                        </div>
+
+                        <div class="col-md-4">
+                            <label for="NetDue" class="form-label">Net Due</label>
+                            <input type="number" step="0.01" min="0" id="NetDue" name="NetDue" class="form-control text-end" value="0.00" readonly />
+                        </div>
+
+                        <div class="col-md-4 d-flex align-items-end">
+                            <div class="form-check mb-2">
+                                <input type="checkbox" id="VatInclusive" name="VatInclusive" value="true" class="form-check-input" checked />
+                                <label for="VatInclusive" class="form-check-label">VAT Inclusive (12%)</label>
+                            </div>
+                        </div>
+
+                        <div class="col-md-12">
+                            <label for="Remarks" class="form-label">Remarks</label>
+                            <textarea id="Remarks" name="Remarks" rows="2" class="form-control"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- 3. Item Details -->
+                    <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-3">
+                        <h6 class="fw-bold mb-0">Item Details</h6>
+                        <button type="button" id="btnAddItemRow" class="btn btn-sm btn-outline-primary">+ Add Item</button>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-sm align-middle" id="poItemsTable">
+                            <thead class="table-light">
+                                <tr>
+                                    <th style="width: 16%;">Code</th>
+                                    <th style="width: 34%;">Item Description</th>
+                                    <th style="width: 13%;">QTY</th>
+                                    <th style="width: 15%;">Unit Price</th>
+                                    <th style="width: 15%;">Total Price</th>
+                                    <th style="width: 7%;" class="text-center">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="poItemsBody">
+                                <!-- Rows added dynamically -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-success">Save Purchase Order</button>
+                </div>
+            </form>
         </div>
     </div>
 </div>
@@ -278,46 +412,6 @@
     <script src="https://cdn.datatables.net/1.13.7/js/dataTables.bootstrap5.min.js"></script>
     <script src="https://cdn.datatables.net/responsive/2.5.0/js/dataTables.responsive.min.js"></script>
     <script src="https://cdn.datatables.net/responsive/2.5.0/js/responsive.bootstrap5.min.js"></script>
-    <script>
-        let poDataTable;
+    <script src="~/js/purchaseorder.js"></script>
 
-        $(function () {
-            poDataTable = $('#potable').DataTable({
-                serverSide: true,
-                processing: true,
-                ajax: {
-                    url: '/PurchaseOrder/GetPurchaseOrders',
-                    type: 'GET',
-                    error: function (xhr) {
-                        $('#poError')
-                            .removeClass('d-none')
-                            .text('Unable to load data (HTTP ' + xhr.status + ').');
-                    }
-                },
-                columns: [
-                    { data: 'podate' },
-                    { data: 'pono' },
-                    { data: 'pokey' },
-                    { data: 'supplierName' },
-                    { data: 'totalDue' },
-                    { data: 'remarks' },
-                    {
-                        data: null,
-                        orderable: false,
-                        searchable: false,
-                        render: function (data, type, row) {
-                            const id = row.poId ?? row.id ?? '';
-                            return '<button type="button" class="btn btn-sm btn-outline-danger" onclick="openDeleteModal(' + id + ')">Delete</button>';
-                        }
-                    }
-                ]
-            });
-        });
-
-        function refreshTable() {
-            if (poDataTable) {
-                poDataTable.ajax.reload(null, false);
-            }
-        }
-    </script>
 }
