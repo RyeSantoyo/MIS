@@ -157,7 +157,7 @@
 </style>
 
 <div class="container-fluid page-wrapper">
-    <div class="page-header">
+@*     <div class="page-header">
         <div class="action-bar">
             <div>
                 <div class="page-title">
@@ -167,7 +167,7 @@
                 <div class="page-subtitle">
                     Manage and monitor purchase orders across the organization.
                 </div>
-            </div>
+            </div> 
 
             <div class="action-bar-left">
                 <span class="status-badge">
@@ -181,7 +181,7 @@
                 </button>
             </div>
         </div>
-    </div>
+    </div> *@
 
     <div class="card dashboard-card table-card">
         <div class="dashboard-card-header">
@@ -191,6 +191,17 @@
                     <div class="dashboard-card-header-subtitle">
                         View, edit, print, or delete existing purchase orders.
                     </div>
+                </div>
+                <div class="action-bar-left">
+                    <span class="status-badge">
+                        <i class="bi bi-circle-fill" style="font-size: 6px;"></i>
+                        Purchasing System
+                    </span>
+
+                    <button type="button" class="btn btn-primary btn-modern" onclick="addNewPo()">
+                        <i class="bi bi-plus-lg"></i>
+                        Add New Purchase Order
+                    </button>
                 </div>
 
                 <button type="button" class="btn btn-outline-secondary btn-modern" onclick="refreshTable()">

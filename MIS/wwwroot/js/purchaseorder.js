@@ -1,4 +1,4 @@
-﻿
+﻿// Get the purchase order data and populate the table //
 $(function () {
     $('#poTable').DataTable({
         serverSide: true,
@@ -25,6 +25,13 @@ $(function () {
         ]
     })
 });
+// End get po //
+
+$(function () {
+
+
+});
+
 
 
 
