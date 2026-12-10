@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Data.Common;
 using System.Data.SqlClient;
 using System.Diagnostics;
 using System.Linq;
@@ -39,9 +40,9 @@ namespace MIS.Controllers
         public async Task<IActionResult> GetPurchaseOrders([FromQuery] int draw, [FromQuery] int start, [FromQuery] int length, [FromQuery(Name = "search[value]")] string? searchValue = null)
         {
 
-            int pageSize = length > 0 ? length :10;
+            int pageSize = length > 0 ? length : 10;
             int offSet = start >= 0 ? start : 0;
-            string ? search = string.IsNullOrWhiteSpace(searchValue) ? null : searchValue.Trim();
+            string? search = string.IsNullOrWhiteSpace(searchValue) ? null : searchValue.Trim();
 
             const string sql = """"
                     Select Count(1) From dbo.PurchaseOrder WITH(NOLOCK);
@@ -105,7 +106,106 @@ namespace MIS.Controllers
             }
 
         }
-        
 
+        [HttpPost("CreatePurchaseOrder")]
+
+        public async Task<IActionResult> CreatePurchaseOrder([FromBody] PurchaseOrder purchaseOrder, CancellationToken cancellationToken = default)
+        {
+            if (purchaseOrder == null)
+            {
+                return BadRequest("Purchase order data is required.");
+            }
+            const string sql = @"
+                INSERT INTO dbo.PurchaseOrder (Clientid, Potype, Podate, Poyr, Pono, SupplierId, SupplierName, 
+                SupplierAddress, AttentionTo, DeliverTo, DeliveryDate, CreditTerms, QuoteYr, QuoteNo, Rsno, Rsdate, TotalDue, 
+                Remarks, Terms, Delivery, IsComplete, RequestBy, ApprovedBy, CreatedDate, CreatedBy, EditDate, EditBy, Pokey,
+                Reference, VATInclusive, VATExAmount, NetDue, ConfirmBy, ConfirmDate, ROYR, RONo)
+
+                VALUES (@Clientid, @Potype, @Podate, @Poyr, @Pono, @SupplierId, @SupplierName, @SupplierAddress, 
+                @AttentionTo, @DeliverTo, @DeliveryDate, @CreditTerms, @QuoteYr, @QuoteNo, @Rsno, @Rsdate, @TotalDue, @Remarks, 
+                @Terms, @Delivery, @IsComplete, @RequestBy, @ApprovedBy, GETDATE(), @CreatedBy, NULL, NULL, @Pokey, @Reference, @VATInclusive, @VATExAmount,
+                 @NetDue, @ConfirmBy, @ConfirmDate, @ROYR, @RONo);
+
+                SELECT CAST(SCOPE_IDENTITY() as bigint);
+            ";
+
+            await using var conn = _connectionFactory();
+            await conn.OpenAsync(cancellationToken);
+            await using var transaction = await conn.BeginTransactionAsync(cancellationToken);
+
+            try
+            {
+
+
+                var parameters =
+                    new
+                    {
+                        purchaseOrder.Clientid,
+                        purchaseOrder.Potype,
+                        purchaseOrder.Podate,
+                        purchaseOrder.Poyr,
+                        purchaseOrder.Pono,
+                        purchaseOrder.SupplierId,
+                        purchaseOrder.SupplierName,
+                        purchaseOrder.SupplierAddress,
+                        purchaseOrder.AttentionTo,
+                        purchaseOrder.DeliverTo,
+                        purchaseOrder.DeliveryDate,
+                        purchaseOrder.CreditTerms,
+                        purchaseOrder.QuoteYr,
+                        purchaseOrder.QuoteNo,
+                        purchaseOrder.Rsno,
+                        purchaseOrder.Rsdate,
+                        purchaseOrder.TotalDue,
+                        purchaseOrder.Remarks,
+                        purchaseOrder.Terms,
+                        purchaseOrder.Delivery,
+                        purchaseOrder.IsComplete,
+                        purchaseOrder.RequestBy,
+                        purchaseOrder.ApprovedBy,
+                        CreatedBy = User.Identity?.Name ?? "System",
+                        purchaseOrder.Pokey,
+                        purchaseOrder.Reference,
+                        purchaseOrder.Vatinclusive,
+                        purchaseOrder.VatexAmount,
+                        purchaseOrder.NetDue,
+                        purchaseOrder.ConfirmBy,
+                        purchaseOrder.ConfirmDate,
+                        purchaseOrder.Royr,
+                        purchaseOrder.Rono
+                    };
+                    var command = new CommandDefinition(
+                        sql, parameters, transaction: transaction, cancellationToken: cancellationToken);
+                    var newPurchaseId = await conn.ExecuteScalarAsync<long>(command);
+                    
+                 await transaction.CommitAsync(cancellationToken);
+                return Ok(new { PurchaseId = newPurchaseId });
+                //var command = new CommandDefinition(sql, parameters, cancellationToken: cancellationToken);
+                //var newPurchaseId = await conn.ExecuteScalarAsync<long>(command);
+            }
+            catch(OperationCanceledException)
+            {
+                await RollbackSafelyAsync(transaction);
+                Log.Warning("Operation was canceled while creating a new purchase order.");
+                throw;
+            }
+            catch (Exception ex)
+            {
+                Log.Error(ex, "Error creating a new purchase order");
+                return StatusCode(500, "An error occurred while creating the purchase order.");
+            }
+           
+        }
+        private async Task RollbackSafelyAsync(DbTransaction transaction)
+            {
+                try
+                {
+                    await transaction.RollbackAsync();
+                }
+                catch (Exception ex)
+                {
+                    Log.Error(ex, "Error rolling back the transaction");
+                }
+        }
     }
 }
