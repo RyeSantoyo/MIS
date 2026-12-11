@@ -99,8 +99,7 @@ namespace MIS.Controllers
             {
                 Log.Error(ex, "Error loading suppliers for DataTables with search {Search}, start {Start}, length {Length}", search, offSet, pageSize);
                 TempData["Error"] = "Unable to load data";
-                return View(new List<Suppliers>());
-
+                return StatusCode(StatusCodes.Status500InternalServerError, new { message = "Unable to load suppliers." });
             }
         }
 

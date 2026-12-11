@@ -111,6 +111,11 @@ namespace MIS.Controllers
 
         public async Task<IActionResult> CreatePurchaseOrder([FromBody] PurchaseOrder purchaseOrder, CancellationToken cancellationToken = default)
         {
+            if(ModelState.IsValid == false)
+            {
+                return BadRequest(ModelState);
+            }
+
             if (purchaseOrder == null)
             {
                 return BadRequest("Purchase order data is required.");
@@ -179,7 +184,7 @@ namespace MIS.Controllers
                     var newPurchaseId = await conn.ExecuteScalarAsync<long>(command);
                     
                  await transaction.CommitAsync(cancellationToken);
-                return Ok(new { PurchaseId = newPurchaseId });
+                 return CreatedAtAction(nameof(GetPurchaseOrders), new { id = newPurchaseId }, new { PurchaseId = newPurchaseId });
                 //var command = new CommandDefinition(sql, parameters, cancellationToken: cancellationToken);
                 //var newPurchaseId = await conn.ExecuteScalarAsync<long>(command);
             }
@@ -191,6 +196,7 @@ namespace MIS.Controllers
             }
             catch (Exception ex)
             {
+                await RollbackSafelyAsync(transaction);
                 Log.Error(ex, "Error creating a new purchase order");
                 return StatusCode(500, "An error occurred while creating the purchase order.");
             }
