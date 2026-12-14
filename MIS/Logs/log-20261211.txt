@@ -7335,3 +7335,22 @@
 2026-12-11 14:26:30.929 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
 2026-12-11 14:26:30.930 +08:00 [INF] HTTP GET /Supplier/GetSuppliers responded 200 in 55.9287 ms
 2026-12-11 14:26:30.934 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier/GetSuppliers?draw=1&start=0&length=1000 - 200 null application/json; charset=utf-8 61.1477ms
+2026-12-11 14:58:09.090 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-11 14:58:09.650 +08:00 [INF] Now listening on: https://localhost:7167
+2026-12-11 14:58:09.651 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-11 14:58:09.707 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-11 14:58:09.709 +08:00 [INF] Hosting environment: Development
+2026-12-11 14:58:09.710 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-11 14:58:11.393 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/ - null null
+2026-12-11 14:58:11.825 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-11 14:58:11.965 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-11 14:58:12.013 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-11 14:58:12.295 +08:00 [INF] Executed ViewResult - view Index executed in 296.2583ms.
+2026-12-11 14:58:12.314 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 341.3479ms
+2026-12-11 14:58:12.318 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-11 14:58:12.324 +08:00 [INF] HTTP GET / responded 200 in 552.4350 ms
+2026-12-11 14:58:12.345 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/ - 200 null text/html; charset=utf-8 970.534ms
+2026-12-11 14:58:12.372 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-11 14:58:12.382 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-11 14:58:12.393 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 21.0794ms
+2026-12-11 14:58:12.517 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 135.3501ms

@@ -15,7 +15,26 @@
                 }
             },
             columns: [
-                { data: 'podate' },
+                {
+                    data: 'podate',
+                    render: function (data, type, row) {
+                        if (!data) return '';
+
+                        // Keep raw ISO string for sorting and filtering
+                        if (type === 'sort' || type === 'type') {
+                            return data;
+                        }
+
+                        const date = new Date(data);
+                        if (isNaN(date.getTime())) return data;
+
+                        const month = String(date.getMonth() + 1).padStart(2, '0');
+                        const day = String(date.getDate()).padStart(2, '0');
+                        const year = date.getFullYear();
+
+                        return `${month}-${day}-${year}`; // e.g., 12-14-2026
+                    }
+                },
                 { data: 'pono' },
                 { data: 'pokey' },
                 { data: 'supplierName' },
@@ -81,5 +100,6 @@
     });
 
 
-})();
 
+
+})();// end of jQuery closure
