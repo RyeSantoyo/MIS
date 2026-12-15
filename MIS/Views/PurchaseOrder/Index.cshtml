@@ -68,6 +68,33 @@
         background: #fff;
         border-radius: 16px;
     }
+    
+    .custom-xs {
+        font-size: 0.75rem;
+        padding: 0.35rem 0.25rem;
+        height: auto;
+    }
+
+    .btn-xs {
+        /* font-size: 0.85rem; */
+        padding: 0.55rem 0.25rem;
+        height: auto;
+    }
+
+    #table tbody tr {
+        cursor: pointer;
+    }
+
+    table.dataTable tbody td {
+        font-size: 13px;
+        padding: 8px 6px;
+        line-height: 1.2;
+    }
+
+    table.dataTable thead th {
+        font-size: 13px;
+        padding: 8px 6px;
+    }
 
     #potable thead th {
         font-size: 0.78rem;
@@ -103,8 +130,7 @@
     .form-control,
     .form-select {
         border-radius: 9px;
-        border-color: #dfe3e8;
-        min-height: 42px;
+        border-color: #dfe3e8;;
     }
 
     .modal-content {
@@ -214,7 +240,7 @@
             <div id="poError" class="alert alert-danger d-none" role="alert"></div>
 
             <div class="table-responsive">
-                <table class="table table-hover table-bordered dt-responsive nowrap"
+                <table class="table table-hover table-bordered dt-responsive nowrap table-sm"
                        id="potable"
                        style="width:100%">
                     <thead class="table-dark">
@@ -282,7 +308,7 @@
                                     <label for="AttentionTo" class="col-sm-3 col-form-label">Attention To</label>
                                     <div class="col-sm-9">
                                         <input type="text" id="AttentionTo" name="AttentionTo"
-                                               class="form-control form-control-sm" placeholder="Contact person" />
+                                               class="form-control custom-xs" placeholder="Contact person" />
                                     </div>
                                 </div>
 

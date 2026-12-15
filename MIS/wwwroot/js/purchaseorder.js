@@ -57,7 +57,9 @@
                     searchable: false,
                     render: function (data, type, row) {
                         const id = row.poId ?? row.id ?? '';
-                        return '<button type="button" class="btn btn-sm btn-outline-danger" onclick="openDeleteModal(' + id + ')">Delete</button>';
+                       // return '<button type="button" class="btn btn-sm btn-outline-danger" onclick="openDeleteModal(' + id + ')">Delete</button>';
+                        return `<div style="display:inline-block" title="Edit Transactions" ><i class="fa-regular fa-trash-can fa-xl" style="color: #e20808;"></i></div>
+                        <div style="display:inline-block" title="Edit Transactions" ><i class="fa-regular fa-pen-to-square fa-xl" style="color: #1e69eb;"></i></div>`;
                     }
                 }
             ]
