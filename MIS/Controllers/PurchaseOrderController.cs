@@ -140,8 +140,6 @@ namespace MIS.Controllers
 
             try
             {
-
-
                 var parameters =
                     new
                     {
@@ -213,5 +211,30 @@ namespace MIS.Controllers
                     Log.Error(ex, "Error rolling back the transaction");
                 }
         }
+
+        [HttpGet("GeneratePoNumber")]
+        public async Task<IActionResult> GeneratePoNumber()
+        {
+            const string sql = """
+                                SELECT TOP (1) Pono
+                                FROM dbo.PurchaseOrder WITH (NOLOCK)
+                                ORDER BY PODate DESC, PurchaseId DESC;
+                                """;
+            string ? latestPo = await _connectionFactory().QueryFirstOrDefaultAsync<string>(sql);
+
+            int nextPoNumber = int.TryParse(latestPo?.Trim(), out int lastSequence) && lastSequence > 0 ? lastSequence + 1 : 1001;
+
+            DateTime poDate = DateTime.Now;
+            string year = (poDate.Year % 100).ToString("00");
+            string poNo = nextPoNumber.ToString();
+            string poKey = $"{year}-{nextPoNumber:D5}";
+
+            return Ok(new
+            {
+                PoNo = poNo,
+                PoKey = poKey
+            });
+        }
+
     }
 }
