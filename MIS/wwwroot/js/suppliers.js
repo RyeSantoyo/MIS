@@ -1,5 +1,7 @@
 ﻿//Get Suppliers
-    $(function () {
+$(function () {
+    let supTable;
+
         $('#suppliersTable').DataTable({
             serverSide: true,
             processing: true,
