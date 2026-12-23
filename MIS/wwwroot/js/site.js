@@ -11,7 +11,7 @@ function formatDate(date) {
     const year = date.getFullYear().toString();
 
     // Concatenate the components with slashes
-    return ${ month } /${day}/${ year };
+  //  return ${ month } /${day}/${ year };
 }
 
 // Function to format date from "mm-dd-yyyy" to "yyyy-mm-dd"
@@ -21,7 +21,7 @@ function formatDateYY(inputDate) {
     let year = formattedDate.getFullYear();
     let month = (1 + formattedDate.getMonth()).toString().padStart(2, '0');
     let day = formattedDate.getDate().toString().padStart(2, '0');
-    return ${ year } -${ month } -${ day };
+    //return ${ year } -${ month } -${ day };
 }
 const svgleft = '<i class="fa-solid fa-arrow-left fa-xl" style="color: #e20808;"></i>'
 const svgright = '<i class="fa-solid fa-arrow-right"></i>'

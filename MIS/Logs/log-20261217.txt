@@ -1,0 +1,877 @@
+2026-12-17 08:54:35.901 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-17 08:54:36.208 +08:00 [INF] Now listening on: https://localhost:7167
+2026-12-17 08:54:36.209 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-17 08:54:36.321 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-17 08:54:36.323 +08:00 [INF] Hosting environment: Development
+2026-12-17 08:54:36.324 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-17 08:54:38.794 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/ - null null
+2026-12-17 08:54:38.955 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-17 08:54:39.012 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-17 08:54:39.032 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-17 08:54:39.120 +08:00 [INF] Executed ViewResult - view Index executed in 98.8004ms.
+2026-12-17 08:54:39.130 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 116.9208ms
+2026-12-17 08:54:39.132 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-17 08:54:39.134 +08:00 [INF] HTTP GET / responded 200 in 195.2603 ms
+2026-12-17 08:54:39.143 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/ - 200 null text/html; charset=utf-8 358.4703ms
+2026-12-17 08:54:39.156 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=h3gtSbXzmiPvIzRXoDaENcoEmqdHxnHt8ufNTl7chjg - null null
+2026-12-17 08:54:39.156 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-17 08:54:39.165 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-17 08:54:39.171 +08:00 [INF] The file /js/site.js was not modified
+2026-12-17 08:54:39.171 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 15.3689ms
+2026-12-17 08:54:39.174 +08:00 [INF] HTTP GET /js/site.js responded 304 in 13.4845 ms
+2026-12-17 08:54:39.179 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=h3gtSbXzmiPvIzRXoDaENcoEmqdHxnHt8ufNTl7chjg - 304 null text/javascript 22.7963ms
+2026-12-17 08:54:39.279 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 114.0712ms
+2026-12-17 11:02:25.772 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-17 11:02:25.942 +08:00 [INF] Now listening on: https://localhost:7167
+2026-12-17 11:02:25.943 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-17 11:02:25.980 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-17 11:02:25.981 +08:00 [INF] Hosting environment: Development
+2026-12-17 11:02:25.982 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-17 11:02:27.747 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/ - null null
+2026-12-17 11:02:27.893 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-17 11:02:27.919 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-17 11:02:27.929 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-17 11:02:28.010 +08:00 [INF] Executed ViewResult - view Index executed in 78.6213ms.
+2026-12-17 11:02:28.018 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 95.5059ms
+2026-12-17 11:02:28.019 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-17 11:02:28.023 +08:00 [INF] HTTP GET / responded 200 in 146.1261 ms
+2026-12-17 11:02:28.031 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/ - 200 null text/html; charset=utf-8 296.1639ms
+2026-12-17 11:02:28.052 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-17 11:02:28.054 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=h3gtSbXzmiPvIzRXoDaENcoEmqdHxnHt8ufNTl7chjg - null null
+2026-12-17 11:02:28.057 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-17 11:02:28.064 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 12.098ms
+2026-12-17 11:02:28.066 +08:00 [INF] The file /js/site.js was not modified
+2026-12-17 11:02:28.069 +08:00 [INF] HTTP GET /js/site.js responded 304 in 10.8747 ms
+2026-12-17 11:02:28.073 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=h3gtSbXzmiPvIzRXoDaENcoEmqdHxnHt8ufNTl7chjg - 304 null text/javascript 19.0132ms
+2026-12-17 11:02:28.097 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 40.6272ms
+2026-12-17 11:02:29.135 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder - null null
+2026-12-17 11:02:29.144 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 11:02:29.146 +08:00 [INF] Route matched with {action = "Index", controller = "PurchaseOrder"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:02:29.151 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-17 11:02:29.209 +08:00 [INF] Executed ViewResult - view Index executed in 59.4365ms.
+2026-12-17 11:02:29.210 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.Index (MIS) in 61.9232ms
+2026-12-17 11:02:29.212 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 11:02:29.212 +08:00 [INF] HTTP GET /PurchaseOrder responded 200 in 70.6017 ms
+2026-12-17 11:02:29.215 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder - 200 null text/html; charset=utf-8 80.308ms
+2026-12-17 11:02:29.238 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/purchaseorder.js - null null
+2026-12-17 11:02:29.241 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-17 11:02:29.242 +08:00 [INF] The file /js/purchaseorder.js was not modified
+2026-12-17 11:02:29.244 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-17 11:02:29.245 +08:00 [INF] HTTP GET /js/purchaseorder.js responded 304 in 3.7666 ms
+2026-12-17 11:02:29.251 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 7.824ms
+2026-12-17 11:02:29.252 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/purchaseorder.js - 304 null text/javascript 14.8848ms
+2026-12-17 11:02:29.276 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 35.5438ms
+2026-12-17 11:02:29.361 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797476549269 - null null
+2026-12-17 11:02:29.366 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:02:29.388 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:02:32.672 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-17 11:02:32.712 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 3322.7827ms
+2026-12-17 11:02:32.713 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:02:32.714 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 3349.5498 ms
+2026-12-17 11:02:32.715 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797476549269 - 200 null application/json; charset=utf-8 3354.0082ms
+2026-12-17 11:02:37.972 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/Supplier/GetSuppliers?draw=1&start=0&length=1000 - null null
+2026-12-17 11:02:37.972 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder/GeneratePoNumber - null null
+2026-12-17 11:02:37.974 +08:00 [INF] Executing endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-17 11:02:37.976 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GeneratePoNumber (MIS)'
+2026-12-17 11:02:37.978 +08:00 [INF] Route matched with {action = "GetSuppliers", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSuppliers(Int32, Int32, Int32, System.String) on controller MIS.Controllers.SupplierController (MIS).
+2026-12-17 11:02:37.978 +08:00 [INF] Route matched with {action = "GeneratePoNumber", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GeneratePoNumber() on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:02:38.019 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.Suppliers, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-17 11:02:38.061 +08:00 [INF] Executed action MIS.Controllers.SupplierController.GetSuppliers (MIS) in 82.0941ms
+2026-12-17 11:02:38.062 +08:00 [INF] Executed endpoint 'MIS.Controllers.SupplierController.GetSuppliers (MIS)'
+2026-12-17 11:02:38.064 +08:00 [INF] HTTP GET /Supplier/GetSuppliers responded 200 in 89.9287 ms
+2026-12-17 11:02:38.066 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/Supplier/GetSuppliers?draw=1&start=0&length=1000 - 200 null application/json; charset=utf-8 94.3009ms
+2026-12-17 11:02:38.787 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType5`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-17 11:02:38.789 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GeneratePoNumber (MIS) in 809.4002ms
+2026-12-17 11:02:38.790 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GeneratePoNumber (MIS)'
+2026-12-17 11:02:38.791 +08:00 [INF] HTTP GET /PurchaseOrder/GeneratePoNumber responded 200 in 815.6296 ms
+2026-12-17 11:02:38.792 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder/GeneratePoNumber - 200 null application/json; charset=utf-8 820.4966ms
+2026-12-17 11:10:24.181 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=2&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=10&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797476549270 - null null
+2026-12-17 11:10:24.185 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:10:24.186 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:10:24.242 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-17 11:10:24.245 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 56.9346ms
+2026-12-17 11:10:24.247 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:10:24.248 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 63.1018 ms
+2026-12-17 11:10:24.249 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=2&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=10&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797476549270 - 200 null application/json; charset=utf-8 67.8535ms
+2026-12-17 11:10:24.808 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=3&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=20&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797476549271 - null null
+2026-12-17 11:10:24.811 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:10:24.812 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:10:24.829 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-17 11:10:24.831 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 17.6227ms
+2026-12-17 11:10:24.832 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:10:24.833 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 21.4190 ms
+2026-12-17 11:10:24.834 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=3&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=20&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797476549271 - 200 null application/json; charset=utf-8 25.9467ms
+2026-12-17 11:10:26.059 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=4&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=30&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797476549272 - null null
+2026-12-17 11:10:26.061 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:10:26.061 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:10:26.077 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-17 11:10:26.079 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 16.7872ms
+2026-12-17 11:10:26.080 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:10:26.081 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 20.0081 ms
+2026-12-17 11:10:26.082 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=4&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=30&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797476549272 - 200 null application/json; charset=utf-8 22.9356ms
+2026-12-17 11:10:56.472 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-17 11:10:56.485 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 3.1669 ms
+2026-12-17 11:10:56.487 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 15.2635ms
+2026-12-17 11:10:56.495 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-17 11:10:56.529 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - null null
+2026-12-17 11:10:56.529 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-17 11:10:56.532 +08:00 [INF] HTTP GET /js/adminlte.min.js.map responded 404 in 0.3942 ms
+2026-12-17 11:10:56.535 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - 404 0 null 6.4746ms
+2026-12-17 11:10:56.543 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/js/adminlte.min.js.map, Response status code: 404
+2026-12-17 11:10:56.565 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-17 11:10:56.565 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - null null
+2026-12-17 11:10:56.569 +08:00 [INF] HTTP GET /css/adminlte.min.css.map responded 404 in 0.3281 ms
+2026-12-17 11:10:56.572 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - 404 0 null 7.3595ms
+2026-12-17 11:10:56.576 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/css/adminlte.min.css.map, Response status code: 404
+2026-12-17 11:10:56.630 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-17 11:10:56.631 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 97.7103 ms
+2026-12-17 11:10:56.633 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 104.0974ms
+2026-12-17 11:10:56.649 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-17 11:10:56.650 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 82.4569 ms
+2026-12-17 11:10:56.652 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 87.8619ms
+2026-12-17 11:10:57.129 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder - null null
+2026-12-17 11:10:57.140 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 11:10:57.140 +08:00 [INF] Route matched with {action = "Index", controller = "PurchaseOrder"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:10:57.142 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-17 11:10:57.147 +08:00 [INF] Executed ViewResult - view Index executed in 5.4421ms.
+2026-12-17 11:10:57.148 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.Index (MIS) in 6.4149ms
+2026-12-17 11:10:57.149 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 11:10:57.149 +08:00 [INF] HTTP GET /PurchaseOrder responded 200 in 9.5291 ms
+2026-12-17 11:10:57.151 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder - 200 null text/html; charset=utf-8 22.0588ms
+2026-12-17 11:10:57.212 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-17 11:10:57.214 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-17 11:10:57.215 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.4813 ms
+2026-12-17 11:10:57.219 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 6.8871ms
+2026-12-17 11:10:57.225 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-17 11:10:57.228 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-17 11:10:57.229 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 11.4913 ms
+2026-12-17 11:10:57.230 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-17 11:10:57.231 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162726 text/css 16.6387ms
+2026-12-17 11:10:57.237 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-17 11:10:57.233 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css - null null
+2026-12-17 11:10:57.255 +08:00 [INF] HTTP GET /css/site.css responded 200 in 21.4062 ms
+2026-12-17 11:10:57.233 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/fontawesome/all.min.css - null null
+2026-12-17 11:10:57.264 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 34.4561ms
+2026-12-17 11:10:57.264 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js - null null
+2026-12-17 11:10:57.273 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-17 11:10:57.287 +08:00 [INF] Sending file. Request path: '/lib/fontawesome/all.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\fontawesome\all.min.css'
+2026-12-17 11:10:57.291 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 17.2721ms
+2026-12-17 11:10:57.253 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/purchaseorder.js - null null
+2026-12-17 11:10:57.240 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css - null null
+2026-12-17 11:10:57.292 +08:00 [INF] HTTP GET /lib/fontawesome/all.min.css responded 200 in 22.0669 ms
+2026-12-17 11:10:57.246 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/css/rowGroup.dataTables.min.css - null null
+2026-12-17 11:10:57.301 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/fontawesome/all.min.css - 200 96526 text/css 67.6395ms
+2026-12-17 11:10:57.305 +08:00 [INF] Sending file. Request path: '/js/purchaseorder.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\purchaseorder.js'
+2026-12-17 11:10:57.303 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\bootstrap-theme\dataTables.bootstrap5.min.js'
+2026-12-17 11:10:57.232 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-17 11:10:57.255 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-17 11:10:57.308 +08:00 [INF] Sending file. Request path: '/lib/datatables/css/rowGroup.dataTables.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\css\rowGroup.dataTables.min.css'
+2026-12-17 11:10:57.309 +08:00 [INF] HTTP GET /js/purchaseorder.js responded 200 in 13.0159 ms
+2026-12-17 11:10:57.321 +08:00 [INF] HTTP GET /lib/datatables/css/rowGroup.dataTables.min.css responded 200 in 17.2207 ms
+2026-12-17 11:10:57.311 +08:00 [INF] HTTP GET /lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js responded 200 in 24.9698 ms
+2026-12-17 11:10:57.307 +08:00 [INF] Sending file. Request path: '/css/adminlte.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\adminlte.min.css'
+2026-12-17 11:10:57.319 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-17 11:10:57.258 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-17 11:10:57.261 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js - null null
+2026-12-17 11:10:57.325 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/css/rowGroup.dataTables.min.css - 200 1343 text/css 78.562ms
+2026-12-17 11:10:57.323 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/purchaseorder.js - 200 8970 text/javascript 70.0842ms
+2026-12-17 11:10:57.326 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js - 200 1473 text/javascript 62.0096ms
+2026-12-17 11:10:57.328 +08:00 [INF] HTTP GET /css/adminlte.min.css responded 200 in 67.0696 ms
+2026-12-17 11:10:57.329 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 14.7714 ms
+2026-12-17 11:10:57.348 +08:00 [INF] Sending file. Request path: '/js/adminlte.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\adminlte.min.js'
+2026-12-17 11:10:57.347 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css - 200 298761 text/css 114.1929ms
+2026-12-17 11:10:57.323 +08:00 [INF] Sending file. Request path: '/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\css\bootstrap-theme\dataTables.bootstrap5.min.css'
+2026-12-17 11:10:57.337 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-17 11:10:57.264 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.min.js - null null
+2026-12-17 11:10:57.268 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.rowGroup.min.js - null null
+2026-12-17 11:10:57.351 +08:00 [INF] HTTP GET /js/adminlte.min.js responded 200 in 17.9852 ms
+2026-12-17 11:10:57.349 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-17 11:10:57.361 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js - 200 18276 text/javascript 100.6651ms
+2026-12-17 11:10:57.362 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 31.8760 ms
+2026-12-17 11:10:57.349 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 118.0177ms
+2026-12-17 11:10:57.355 +08:00 [INF] HTTP GET /lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css responded 200 in 56.4632 ms
+2026-12-17 11:10:57.356 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 35.7748 ms
+2026-12-17 11:10:57.366 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78474 text/javascript 108.4062ms
+2026-12-17 11:10:57.370 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css - 200 19708 text/css 130.9803ms
+2026-12-17 11:10:57.373 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89503 text/javascript 117.2601ms
+2026-12-17 11:10:57.271 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=h3gtSbXzmiPvIzRXoDaENcoEmqdHxnHt8ufNTl7chjg - null null
+2026-12-17 11:10:57.273 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-17 11:10:57.376 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/dataTables.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\dataTables.min.js'
+2026-12-17 11:10:57.364 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/dataTables.rowGroup.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\dataTables.rowGroup.min.js'
+2026-12-17 11:10:57.387 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-17 11:10:57.388 +08:00 [INF] HTTP GET /lib/datatables/js/dataTables.min.js responded 200 in 31.2692 ms
+2026-12-17 11:10:57.391 +08:00 [INF] HTTP GET /lib/datatables/js/dataTables.rowGroup.min.js responded 200 in 31.1679 ms
+2026-12-17 11:10:57.395 +08:00 [INF] HTTP GET /js/site.js responded 200 in 10.1313 ms
+2026-12-17 11:10:57.397 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.min.js - 200 98042 text/javascript 132.3468ms
+2026-12-17 11:10:57.405 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=h3gtSbXzmiPvIzRXoDaENcoEmqdHxnHt8ufNTl7chjg - 200 2279 text/javascript 133.8748ms
+2026-12-17 11:10:57.401 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.rowGroup.min.js - 200 4108 text/javascript 132.6766ms
+2026-12-17 11:10:57.422 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 148.8195ms
+2026-12-17 11:10:57.423 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/webfonts/fa-regular-400.woff2 - null null
+2026-12-17 11:10:57.423 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/webfonts/fa-solid-900.woff2 - null null
+2026-12-17 11:10:57.447 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-17 11:10:57.447 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - null null
+2026-12-17 11:10:57.450 +08:00 [INF] Sending file. Request path: '/lib/webfonts/fa-regular-400.woff2'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\webfonts\fa-regular-400.woff2'
+2026-12-17 11:10:57.455 +08:00 [INF] Sending file. Request path: '/lib/webfonts/fa-solid-900.woff2'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\webfonts\fa-solid-900.woff2'
+2026-12-17 11:10:57.458 +08:00 [INF] HTTP GET /lib/webfonts/fa-regular-400.woff2 responded 200 in 27.2809 ms
+2026-12-17 11:10:57.460 +08:00 [INF] HTTP GET /lib/webfonts/fa-solid-900.woff2 responded 200 in 26.2812 ms
+2026-12-17 11:10:57.459 +08:00 [INF] HTTP GET /css/adminlte.min.css.map responded 404 in 2.6137 ms
+2026-12-17 11:10:57.464 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-17 11:10:57.464 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/webfonts/fa-regular-400.woff2 - 200 25472 font/woff2 41.3029ms
+2026-12-17 11:10:57.465 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/webfonts/fa-solid-900.woff2 - 200 158220 font/woff2 43.0221ms
+2026-12-17 11:10:57.467 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - 404 0 null 19.9707ms
+2026-12-17 11:10:57.467 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 16.3823 ms
+2026-12-17 11:10:57.472 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-17 11:10:57.472 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - null null
+2026-12-17 11:10:57.475 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/css/adminlte.min.css.map, Response status code: 404
+2026-12-17 11:10:57.477 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 30.1289ms
+2026-12-17 11:10:57.488 +08:00 [INF] HTTP GET /js/adminlte.min.js.map responded 404 in 1.6359 ms
+2026-12-17 11:10:57.491 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-17 11:10:57.493 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - 404 0 null 22.0423ms
+2026-12-17 11:10:57.495 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 15.1112 ms
+2026-12-17 11:10:57.497 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/js/adminlte.min.js.map, Response status code: 404
+2026-12-17 11:10:57.499 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 27.396ms
+2026-12-17 11:10:57.586 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797477057447 - null null
+2026-12-17 11:10:57.589 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:10:57.592 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:10:57.610 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-17 11:10:57.616 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-17 11:10:57.617 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 4.9304 ms
+2026-12-17 11:10:57.618 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-17 11:10:57.620 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 9.6677ms
+2026-12-17 11:10:57.623 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 26.2213ms
+2026-12-17 11:10:57.628 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:10:57.630 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 40.9952 ms
+2026-12-17 11:10:57.633 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797477057447 - 200 null application/json; charset=utf-8 47.4506ms
+2026-12-17 11:14:35.768 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder - null null
+2026-12-17 11:14:35.780 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 11:14:35.782 +08:00 [INF] Route matched with {action = "Index", controller = "PurchaseOrder"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:14:35.785 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-17 11:14:35.798 +08:00 [INF] Executed ViewResult - view Index executed in 13.8295ms.
+2026-12-17 11:14:35.812 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.Index (MIS) in 28.6017ms
+2026-12-17 11:14:35.822 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 11:14:35.825 +08:00 [INF] HTTP GET /PurchaseOrder responded 200 in 44.5770 ms
+2026-12-17 11:14:35.827 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder - 200 null text/html; charset=utf-8 59.5174ms
+2026-12-17 11:14:35.917 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-17 11:14:35.917 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-17 11:14:35.919 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-17 11:14:35.941 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-17 11:14:35.964 +08:00 [INF] HTTP GET /css/site.css responded 200 in 32.1581 ms
+2026-12-17 11:14:35.978 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 60.816ms
+2026-12-17 11:14:35.977 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-17 11:14:35.990 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css - null null
+2026-12-17 11:14:35.995 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-17 11:14:35.997 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 34.6733 ms
+2026-12-17 11:14:35.998 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 51.4212 ms
+2026-12-17 11:14:36.008 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 89.3611ms
+2026-12-17 11:14:36.009 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162726 text/css 93.6634ms
+2026-12-17 11:14:36.009 +08:00 [INF] Sending file. Request path: '/css/adminlte.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\adminlte.min.css'
+2026-12-17 11:14:36.021 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/fontawesome/all.min.css - null null
+2026-12-17 11:14:36.026 +08:00 [INF] HTTP GET /css/adminlte.min.css responded 200 in 28.1801 ms
+2026-12-17 11:14:36.031 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css - 200 298761 text/css 41.0737ms
+2026-12-17 11:14:36.032 +08:00 [INF] Sending file. Request path: '/lib/fontawesome/all.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\fontawesome\all.min.css'
+2026-12-17 11:14:36.038 +08:00 [INF] HTTP GET /lib/fontawesome/all.min.css responded 200 in 10.1722 ms
+2026-12-17 11:14:36.040 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css - null null
+2026-12-17 11:14:36.040 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/fontawesome/all.min.css - 200 96526 text/css 19.8628ms
+2026-12-17 11:14:36.046 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/css/rowGroup.dataTables.min.css - null null
+2026-12-17 11:14:36.045 +08:00 [INF] Sending file. Request path: '/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\css\bootstrap-theme\dataTables.bootstrap5.min.css'
+2026-12-17 11:14:36.047 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-17 11:14:36.050 +08:00 [INF] HTTP GET /lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css responded 200 in 7.6137 ms
+2026-12-17 11:14:36.052 +08:00 [INF] Sending file. Request path: '/lib/datatables/css/rowGroup.dataTables.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\css\rowGroup.dataTables.min.css'
+2026-12-17 11:14:36.054 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.2307 ms
+2026-12-17 11:14:36.055 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css - 200 19708 text/css 15.3531ms
+2026-12-17 11:14:36.056 +08:00 [INF] HTTP GET /lib/datatables/css/rowGroup.dataTables.min.css responded 200 in 6.4873 ms
+2026-12-17 11:14:36.057 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 11.0061ms
+2026-12-17 11:14:36.060 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/purchaseorder.js - null null
+2026-12-17 11:14:36.060 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-17 11:14:36.069 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-17 11:14:36.064 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-17 11:14:36.070 +08:00 [INF] Sending file. Request path: '/js/purchaseorder.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\purchaseorder.js'
+2026-12-17 11:14:36.076 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-17 11:14:36.061 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/css/rowGroup.dataTables.min.css - 200 1343 text/css 16.0433ms
+2026-12-17 11:14:36.080 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-17 11:14:36.081 +08:00 [INF] HTTP GET /js/purchaseorder.js responded 200 in 14.9777 ms
+2026-12-17 11:14:36.083 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 12.5119 ms
+2026-12-17 11:14:36.089 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 12.2393 ms
+2026-12-17 11:14:36.090 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/purchaseorder.js - 200 8970 text/javascript 30.4121ms
+2026-12-17 11:14:36.092 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89503 text/javascript 31.7139ms
+2026-12-17 11:14:36.093 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78474 text/javascript 24.1755ms
+2026-12-17 11:14:36.105 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js - null null
+2026-12-17 11:14:36.116 +08:00 [INF] Sending file. Request path: '/js/adminlte.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\adminlte.min.js'
+2026-12-17 11:14:36.118 +08:00 [INF] HTTP GET /js/adminlte.min.js responded 200 in 5.2052 ms
+2026-12-17 11:14:36.116 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.min.js - null null
+2026-12-17 11:14:36.120 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js - 200 18276 text/javascript 15.7041ms
+2026-12-17 11:14:36.128 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js - null null
+2026-12-17 11:14:36.129 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/dataTables.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\dataTables.min.js'
+2026-12-17 11:14:36.133 +08:00 [INF] HTTP GET /lib/datatables/js/dataTables.min.js responded 200 in 10.5740 ms
+2026-12-17 11:14:36.135 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - null null
+2026-12-17 11:14:36.134 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\bootstrap-theme\dataTables.bootstrap5.min.js'
+2026-12-17 11:14:36.135 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-17 11:14:36.136 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.min.js - 200 98042 text/javascript 19.943ms
+2026-12-17 11:14:36.144 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.rowGroup.min.js - null null
+2026-12-17 11:14:36.139 +08:00 [INF] HTTP GET /js/adminlte.min.js.map responded 404 in 0.2932 ms
+2026-12-17 11:14:36.140 +08:00 [INF] HTTP GET /lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js responded 200 in 7.1650 ms
+2026-12-17 11:14:36.154 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - 404 0 null 18.6502ms
+2026-12-17 11:14:36.157 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js - 200 1473 text/javascript 29.4337ms
+2026-12-17 11:14:36.160 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/js/adminlte.min.js.map, Response status code: 404
+2026-12-17 11:14:36.160 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/dataTables.rowGroup.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\dataTables.rowGroup.min.js'
+2026-12-17 11:14:36.155 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=bMiR6xdgy_xcehW1hdiES04y4ng3THIfTJs6Q8uCblE - null null
+2026-12-17 11:14:36.164 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-17 11:14:36.169 +08:00 [INF] HTTP GET /lib/datatables/js/dataTables.rowGroup.min.js responded 200 in 18.7002 ms
+2026-12-17 11:14:36.173 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-17 11:14:36.174 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 32.0998 ms
+2026-12-17 11:14:36.175 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.rowGroup.min.js - 200 4108 text/javascript 31.5064ms
+2026-12-17 11:14:36.176 +08:00 [INF] HTTP GET /js/site.js responded 200 in 4.7459 ms
+2026-12-17 11:14:36.178 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 42.6161ms
+2026-12-17 11:14:36.182 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=bMiR6xdgy_xcehW1hdiES04y4ng3THIfTJs6Q8uCblE - 200 2281 text/javascript 26.7411ms
+2026-12-17 11:14:36.230 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-17 11:14:36.233 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 3.9084ms
+2026-12-17 11:14:36.241 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-17 11:14:36.255 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 13.9011ms
+2026-12-17 11:14:36.372 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/webfonts/fa-solid-900.woff2 - null null
+2026-12-17 11:14:36.372 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/webfonts/fa-regular-400.woff2 - null null
+2026-12-17 11:14:36.380 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-17 11:14:36.383 +08:00 [INF] Sending file. Request path: '/lib/webfonts/fa-regular-400.woff2'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\webfonts\fa-regular-400.woff2'
+2026-12-17 11:14:36.380 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - null null
+2026-12-17 11:14:36.387 +08:00 [INF] HTTP GET /lib/webfonts/fa-regular-400.woff2 responded 200 in 6.3115 ms
+2026-12-17 11:14:36.393 +08:00 [INF] HTTP GET /css/adminlte.min.css.map responded 404 in 0.6777 ms
+2026-12-17 11:14:36.395 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/webfonts/fa-regular-400.woff2 - 200 25472 font/woff2 22.7304ms
+2026-12-17 11:14:36.384 +08:00 [INF] Sending file. Request path: '/lib/webfonts/fa-solid-900.woff2'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\webfonts\fa-solid-900.woff2'
+2026-12-17 11:14:36.398 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-17 11:14:36.398 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - 404 0 null 18.0076ms
+2026-12-17 11:14:36.401 +08:00 [INF] HTTP GET /lib/webfonts/fa-solid-900.woff2 responded 200 in 23.8752 ms
+2026-12-17 11:14:36.402 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 16.8205 ms
+2026-12-17 11:14:36.405 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/css/adminlte.min.css.map, Response status code: 404
+2026-12-17 11:14:36.407 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/webfonts/fa-solid-900.woff2 - 200 158220 font/woff2 35.2654ms
+2026-12-17 11:14:36.409 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 28.9244ms
+2026-12-17 11:14:36.434 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797477276107 - null null
+2026-12-17 11:14:36.438 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:14:36.439 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:14:36.458 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-17 11:14:36.460 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-17 11:14:36.462 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-17 11:14:36.463 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 22.6431ms
+2026-12-17 11:14:36.464 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 3.7935 ms
+2026-12-17 11:14:36.465 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:14:36.466 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 9.161ms
+2026-12-17 11:14:36.467 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 29.5914 ms
+2026-12-17 11:14:36.471 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797477276107 - 200 null application/json; charset=utf-8 37.9523ms
+2026-12-17 11:14:40.584 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder - null null
+2026-12-17 11:14:40.588 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 11:14:40.589 +08:00 [INF] Route matched with {action = "Index", controller = "PurchaseOrder"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:14:40.589 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-17 11:14:40.594 +08:00 [INF] Executed ViewResult - view Index executed in 4.5898ms.
+2026-12-17 11:14:40.595 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.Index (MIS) in 6.0946ms
+2026-12-17 11:14:40.596 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 11:14:40.597 +08:00 [INF] HTTP GET /PurchaseOrder responded 200 in 9.3316 ms
+2026-12-17 11:14:40.598 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder - 200 null text/html; charset=utf-8 13.9141ms
+2026-12-17 11:14:40.660 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-17 11:14:40.663 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-17 11:14:40.661 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-17 11:14:40.673 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-17 11:14:40.676 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-17 11:14:40.680 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-17 11:14:40.679 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 7.2206 ms
+2026-12-17 11:14:40.698 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.rowGroup.min.js - null null
+2026-12-17 11:14:40.698 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 37.4016ms
+2026-12-17 11:14:40.710 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-17 11:14:40.718 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/dataTables.rowGroup.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\dataTables.rowGroup.min.js'
+2026-12-17 11:14:40.682 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-17 11:14:40.729 +08:00 [INF] HTTP GET /lib/datatables/js/dataTables.rowGroup.min.js responded 200 in 23.7890 ms
+2026-12-17 11:14:40.731 +08:00 [INF] HTTP GET /css/site.css responded 200 in 55.9870 ms
+2026-12-17 11:14:40.733 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.rowGroup.min.js - 200 4108 text/javascript 35.4471ms
+2026-12-17 11:14:40.738 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 77.3713ms
+2026-12-17 11:14:40.698 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js - null null
+2026-12-17 11:14:40.669 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css - null null
+2026-12-17 11:14:40.755 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.9011ms
+2026-12-17 11:14:40.762 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\bootstrap-theme\dataTables.bootstrap5.min.js'
+2026-12-17 11:14:40.674 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-17 11:14:40.771 +08:00 [INF] HTTP GET /lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js responded 200 in 13.5675 ms
+2026-12-17 11:14:40.674 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/fontawesome/all.min.css - null null
+2026-12-17 11:14:40.674 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css - null null
+2026-12-17 11:14:40.774 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js - 200 1473 text/javascript 76.1396ms
+2026-12-17 11:14:40.772 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 107.7880 ms
+2026-12-17 11:14:40.783 +08:00 [INF] Sending file. Request path: '/lib/fontawesome/all.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\fontawesome\all.min.css'
+2026-12-17 11:14:40.674 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/css/rowGroup.dataTables.min.css - null null
+2026-12-17 11:14:40.676 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/purchaseorder.js - null null
+2026-12-17 11:14:40.785 +08:00 [INF] Sending file. Request path: '/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\css\bootstrap-theme\dataTables.bootstrap5.min.css'
+2026-12-17 11:14:40.788 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162726 text/css 129.0666ms
+2026-12-17 11:14:40.789 +08:00 [INF] HTTP GET /lib/fontawesome/all.min.css responded 200 in 10.4302 ms
+2026-12-17 11:14:40.683 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js - null null
+2026-12-17 11:14:40.692 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.min.js - null null
+2026-12-17 11:14:40.799 +08:00 [INF] HTTP GET /lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css responded 200 in 15.7427 ms
+2026-12-17 11:14:40.802 +08:00 [INF] Sending file. Request path: '/js/purchaseorder.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\purchaseorder.js'
+2026-12-17 11:14:40.812 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css - 200 19708 text/css 138.4823ms
+2026-12-17 11:14:40.813 +08:00 [INF] HTTP GET /js/purchaseorder.js responded 200 in 15.8080 ms
+2026-12-17 11:14:40.803 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/fontawesome/all.min.css - 200 96526 text/css 129.1543ms
+2026-12-17 11:14:40.799 +08:00 [INF] Sending file. Request path: '/lib/datatables/css/rowGroup.dataTables.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\css\rowGroup.dataTables.min.css'
+2026-12-17 11:14:40.809 +08:00 [INF] Sending file. Request path: '/js/adminlte.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\adminlte.min.js'
+2026-12-17 11:14:40.698 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=bMiR6xdgy_xcehW1hdiES04y4ng3THIfTJs6Q8uCblE - null null
+2026-12-17 11:14:40.710 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-17 11:14:40.818 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/purchaseorder.js - 200 8970 text/javascript 142.2867ms
+2026-12-17 11:14:40.828 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-17 11:14:40.822 +08:00 [INF] HTTP GET /lib/datatables/css/rowGroup.dataTables.min.css responded 200 in 27.6052 ms
+2026-12-17 11:14:40.823 +08:00 [INF] HTTP GET /js/adminlte.min.js responded 200 in 17.6124 ms
+2026-12-17 11:14:40.815 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/dataTables.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\dataTables.min.js'
+2026-12-17 11:14:40.711 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-17 11:14:40.726 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-17 11:14:40.727 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-17 11:14:40.772 +08:00 [INF] Sending file. Request path: '/css/adminlte.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\adminlte.min.css'
+2026-12-17 11:14:40.830 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 119.7064ms
+2026-12-17 11:14:40.833 +08:00 [INF] HTTP GET /js/site.js responded 200 in 6.3654 ms
+2026-12-17 11:14:40.834 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/css/rowGroup.dataTables.min.css - 200 1343 text/css 160.5285ms
+2026-12-17 11:14:40.836 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js - 200 18276 text/javascript 153.6015ms
+2026-12-17 11:14:40.837 +08:00 [INF] HTTP GET /lib/datatables/js/dataTables.min.js responded 200 in 27.9029 ms
+2026-12-17 11:14:40.842 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 1.0701 ms
+2026-12-17 11:14:40.842 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 149.2679 ms
+2026-12-17 11:14:40.843 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 152.0317 ms
+2026-12-17 11:14:40.844 +08:00 [INF] HTTP GET /css/adminlte.min.css responded 200 in 80.0622 ms
+2026-12-17 11:14:40.847 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=bMiR6xdgy_xcehW1hdiES04y4ng3THIfTJs6Q8uCblE - 200 2281 text/javascript 148.4885ms
+2026-12-17 11:14:40.853 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.min.js - 200 98042 text/javascript 160.9479ms
+2026-12-17 11:14:40.856 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 145.4147ms
+2026-12-17 11:14:40.859 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78474 text/javascript 179.6111ms
+2026-12-17 11:14:40.861 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89503 text/javascript 185.0014ms
+2026-12-17 11:14:40.863 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css - 200 298761 text/css 193.477ms
+2026-12-17 11:14:40.872 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-17 11:14:40.904 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/webfonts/fa-solid-900.woff2 - null null
+2026-12-17 11:14:40.904 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/webfonts/fa-regular-400.woff2 - null null
+2026-12-17 11:14:40.913 +08:00 [INF] Sending file. Request path: '/lib/webfonts/fa-solid-900.woff2'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\webfonts\fa-solid-900.woff2'
+2026-12-17 11:14:40.915 +08:00 [INF] Sending file. Request path: '/lib/webfonts/fa-regular-400.woff2'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\webfonts\fa-regular-400.woff2'
+2026-12-17 11:14:40.915 +08:00 [INF] HTTP GET /lib/webfonts/fa-solid-900.woff2 responded 200 in 8.8346 ms
+2026-12-17 11:14:40.916 +08:00 [INF] HTTP GET /lib/webfonts/fa-regular-400.woff2 responded 200 in 4.9884 ms
+2026-12-17 11:14:40.919 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/webfonts/fa-solid-900.woff2 - 200 158220 font/woff2 14.8235ms
+2026-12-17 11:14:40.920 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/webfonts/fa-regular-400.woff2 - 200 25472 font/woff2 16.1887ms
+2026-12-17 11:14:40.954 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - null null
+2026-12-17 11:14:40.954 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-17 11:14:40.954 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - null null
+2026-12-17 11:14:40.954 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-17 11:14:40.963 +08:00 [INF] HTTP GET /css/adminlte.min.css.map responded 404 in 0.3664 ms
+2026-12-17 11:14:40.971 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-17 11:14:40.973 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - 404 0 null 19.5983ms
+2026-12-17 11:14:40.975 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 16.0703 ms
+2026-12-17 11:14:40.956 +08:00 [INF] HTTP GET /js/adminlte.min.js.map responded 404 in 0.1904 ms
+2026-12-17 11:14:40.981 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-17 11:14:40.981 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/css/adminlte.min.css.map, Response status code: 404
+2026-12-17 11:14:40.983 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 29.6508ms
+2026-12-17 11:14:40.985 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - 404 0 null 31.2594ms
+2026-12-17 11:14:40.986 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 16.4378 ms
+2026-12-17 11:14:40.993 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/js/adminlte.min.js.map, Response status code: 404
+2026-12-17 11:14:40.994 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 40.5709ms
+2026-12-17 11:14:41.056 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797477280886 - null null
+2026-12-17 11:14:41.064 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:14:41.065 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:14:41.093 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-17 11:14:41.100 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-17 11:14:41.101 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 3.5706 ms
+2026-12-17 11:14:41.103 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 10.6858ms
+2026-12-17 11:14:41.113 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-17 11:14:41.118 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 24.3554ms
+2026-12-17 11:14:41.120 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:14:41.121 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 57.8963 ms
+2026-12-17 11:14:41.123 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797477280886 - 200 null application/json; charset=utf-8 68.1459ms
+2026-12-17 11:15:16.512 +08:00 [INF] User profile is available. Using 'C:\Users\John\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-17 11:15:16.707 +08:00 [INF] Now listening on: https://localhost:7167
+2026-12-17 11:15:16.709 +08:00 [INF] Now listening on: http://localhost:5218
+2026-12-17 11:15:16.762 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-17 11:15:16.763 +08:00 [INF] Hosting environment: Development
+2026-12-17 11:15:16.764 +08:00 [INF] Content root path: D:\MIS\MIS\MIS
+2026-12-17 11:15:17.246 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/ - null null
+2026-12-17 11:15:17.361 +08:00 [INF] Executing endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-17 11:15:17.391 +08:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.HomeController (MIS).
+2026-12-17 11:15:17.398 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-17 11:15:17.478 +08:00 [INF] Executed ViewResult - view Index executed in 80.1116ms.
+2026-12-17 11:15:17.485 +08:00 [INF] Executed action MIS.Controllers.HomeController.Index (MIS) in 92.1509ms
+2026-12-17 11:15:17.488 +08:00 [INF] Executed endpoint 'MIS.Controllers.HomeController.Index (MIS)'
+2026-12-17 11:15:17.491 +08:00 [INF] HTTP GET / responded 200 in 145.4875 ms
+2026-12-17 11:15:17.496 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/ - 200 null text/html; charset=utf-8 263.0696ms
+2026-12-17 11:15:17.512 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=2qMLeHXFqiWQouN8O56wWLsmCURISMTG-lQq0Xb_9zM - null null
+2026-12-17 11:15:17.512 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-17 11:15:17.517 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-17 11:15:17.523 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 10.7235ms
+2026-12-17 11:15:17.529 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-17 11:15:17.531 +08:00 [INF] HTTP GET /js/site.js responded 200 in 15.2283 ms
+2026-12-17 11:15:17.532 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=2qMLeHXFqiWQouN8O56wWLsmCURISMTG-lQq0Xb_9zM - 200 2283 text/javascript 19.9636ms
+2026-12-17 11:15:17.551 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.1836ms
+2026-12-17 11:15:43.656 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder - null null
+2026-12-17 11:15:43.665 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 11:15:43.668 +08:00 [INF] Route matched with {action = "Index", controller = "PurchaseOrder"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:15:43.674 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-17 11:15:43.710 +08:00 [INF] Executed ViewResult - view Index executed in 39.2519ms.
+2026-12-17 11:15:43.712 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.Index (MIS) in 42.7231ms
+2026-12-17 11:15:43.714 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 11:15:43.714 +08:00 [INF] HTTP GET /PurchaseOrder responded 200 in 50.8957 ms
+2026-12-17 11:15:43.716 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder - 200 null text/html; charset=utf-8 60.5416ms
+2026-12-17 11:15:43.740 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=2qMLeHXFqiWQouN8O56wWLsmCURISMTG-lQq0Xb_9zM - null null
+2026-12-17 11:15:43.741 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-17 11:15:43.742 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-17 11:15:43.746 +08:00 [INF] The file /js/site.js was not modified
+2026-12-17 11:15:43.752 +08:00 [INF] HTTP GET /js/site.js responded 304 in 9.0269 ms
+2026-12-17 11:15:43.753 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 10.7945ms
+2026-12-17 11:15:43.756 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=2qMLeHXFqiWQouN8O56wWLsmCURISMTG-lQq0Xb_9zM - 304 null text/javascript 16.5991ms
+2026-12-17 11:15:43.765 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 24.0292ms
+2026-12-17 11:15:43.844 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797477343750 - null null
+2026-12-17 11:15:43.850 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:15:43.875 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:15:44.134 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-17 11:15:44.171 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 293.3528ms
+2026-12-17 11:15:44.172 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:15:44.173 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 325.1264 ms
+2026-12-17 11:15:44.174 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797477343750 - 200 null application/json; charset=utf-8 330.8953ms
+2026-12-17 11:15:44.861 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-17 11:15:44.865 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.7757 ms
+2026-12-17 11:15:44.866 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 5.6025ms
+2026-12-17 11:15:44.869 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-17 11:15:44.909 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-17 11:15:44.909 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - null null
+2026-12-17 11:15:44.915 +08:00 [INF] HTTP GET /js/adminlte.min.js.map responded 404 in 0.3134 ms
+2026-12-17 11:15:44.917 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - 404 0 null 7.3912ms
+2026-12-17 11:15:44.921 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/js/adminlte.min.js.map, Response status code: 404
+2026-12-17 11:15:44.928 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-17 11:15:44.930 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 17.4134 ms
+2026-12-17 11:15:44.933 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 23.7739ms
+2026-12-17 11:15:44.947 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - null null
+2026-12-17 11:15:44.947 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-17 11:15:44.949 +08:00 [INF] HTTP GET /css/adminlte.min.css.map responded 404 in 0.2532 ms
+2026-12-17 11:15:44.954 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - 404 0 null 6.4496ms
+2026-12-17 11:15:44.959 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/css/adminlte.min.css.map, Response status code: 404
+2026-12-17 11:15:44.963 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-17 11:15:44.964 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 13.7649 ms
+2026-12-17 11:15:44.966 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 18.7757ms
+2026-12-17 11:15:45.560 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder - null null
+2026-12-17 11:15:45.564 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 11:15:45.567 +08:00 [INF] Route matched with {action = "Index", controller = "PurchaseOrder"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:15:45.570 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-17 11:15:45.583 +08:00 [INF] Executed ViewResult - view Index executed in 14.2372ms.
+2026-12-17 11:15:45.586 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.Index (MIS) in 17.4168ms
+2026-12-17 11:15:45.587 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 11:15:45.588 +08:00 [INF] HTTP GET /PurchaseOrder responded 200 in 23.7366 ms
+2026-12-17 11:15:45.591 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder - 200 null text/html; charset=utf-8 30.5494ms
+2026-12-17 11:15:45.646 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-17 11:15:45.649 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-17 11:15:45.649 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.8093 ms
+2026-12-17 11:15:45.654 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 8.2349ms
+2026-12-17 11:15:45.656 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-17 11:15:45.664 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css - null null
+2026-12-17 11:15:45.674 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-17 11:15:45.664 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/fontawesome/all.min.css - null null
+2026-12-17 11:15:45.687 +08:00 [INF] HTTP GET /css/site.css responded 200 in 18.7289 ms
+2026-12-17 11:15:45.690 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.rowGroup.min.js - null null
+2026-12-17 11:15:45.662 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-17 11:15:45.693 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 38.1999ms
+2026-12-17 11:15:45.697 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-17 11:15:45.693 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=2qMLeHXFqiWQouN8O56wWLsmCURISMTG-lQq0Xb_9zM - null null
+2026-12-17 11:15:45.701 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-17 11:15:45.699 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-17 11:15:45.707 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-17 11:15:45.709 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 10.9049 ms
+2026-12-17 11:15:45.711 +08:00 [INF] Sending file. Request path: '/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\css\bootstrap-theme\dataTables.bootstrap5.min.css'
+2026-12-17 11:15:45.711 +08:00 [INF] HTTP GET /js/site.js responded 200 in 6.7017 ms
+2026-12-17 11:15:45.664 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-17 11:15:45.665 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/purchaseorder.js - null null
+2026-12-17 11:15:45.713 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/dataTables.rowGroup.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\dataTables.rowGroup.min.js'
+2026-12-17 11:15:45.714 +08:00 [INF] HTTP GET /lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css responded 200 in 28.1400 ms
+2026-12-17 11:15:45.715 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=2qMLeHXFqiWQouN8O56wWLsmCURISMTG-lQq0Xb_9zM - 200 2283 text/javascript 21.9534ms
+2026-12-17 11:15:45.720 +08:00 [INF] HTTP GET /lib/datatables/js/dataTables.rowGroup.min.js responded 200 in 24.7623 ms
+2026-12-17 11:15:45.721 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css - 200 19708 text/css 56.8475ms
+2026-12-17 11:15:45.725 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.rowGroup.min.js - 200 4108 text/javascript 35.385ms
+2026-12-17 11:15:45.728 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-17 11:15:45.724 +08:00 [INF] Sending file. Request path: '/js/purchaseorder.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\purchaseorder.js'
+2026-12-17 11:15:45.731 +08:00 [INF] Sending file. Request path: '/lib/fontawesome/all.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\fontawesome\all.min.css'
+2026-12-17 11:15:45.731 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 78.7207 ms
+2026-12-17 11:15:45.734 +08:00 [INF] HTTP GET /lib/fontawesome/all.min.css responded 200 in 42.7243 ms
+2026-12-17 11:15:45.737 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162726 text/css 87.9894ms
+2026-12-17 11:15:45.732 +08:00 [INF] HTTP GET /js/purchaseorder.js responded 200 in 13.6728 ms
+2026-12-17 11:15:45.713 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 51.0107ms
+2026-12-17 11:15:45.717 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 19.794ms
+2026-12-17 11:15:45.664 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css - null null
+2026-12-17 11:15:45.665 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/css/rowGroup.dataTables.min.css - null null
+2026-12-17 11:15:45.739 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/fontawesome/all.min.css - 200 96526 text/css 74.7805ms
+2026-12-17 11:15:45.743 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/purchaseorder.js - 200 8970 text/javascript 77.21ms
+2026-12-17 11:15:45.738 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.9847ms
+2026-12-17 11:15:45.756 +08:00 [INF] Sending file. Request path: '/lib/datatables/css/rowGroup.dataTables.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\css\rowGroup.dataTables.min.css'
+2026-12-17 11:15:45.667 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-17 11:15:45.671 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-17 11:15:45.758 +08:00 [INF] Sending file. Request path: '/css/adminlte.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\adminlte.min.css'
+2026-12-17 11:15:45.763 +08:00 [INF] HTTP GET /lib/datatables/css/rowGroup.dataTables.min.css responded 200 in 10.6018 ms
+2026-12-17 11:15:45.770 +08:00 [INF] HTTP GET /css/adminlte.min.css responded 200 in 21.4577 ms
+2026-12-17 11:15:45.769 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-17 11:15:45.685 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js - null null
+2026-12-17 11:15:45.686 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.min.js - null null
+2026-12-17 11:15:45.776 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css - 200 298761 text/css 111.9171ms
+2026-12-17 11:15:45.777 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 12.3901 ms
+2026-12-17 11:15:45.774 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/css/rowGroup.dataTables.min.css - 200 1343 text/css 108.1335ms
+2026-12-17 11:15:45.783 +08:00 [INF] Sending file. Request path: '/js/adminlte.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\adminlte.min.js'
+2026-12-17 11:15:45.773 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-17 11:15:45.689 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js - null null
+2026-12-17 11:15:45.789 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/dataTables.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\dataTables.min.js'
+2026-12-17 11:15:45.790 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89503 text/javascript 123.3239ms
+2026-12-17 11:15:45.794 +08:00 [INF] HTTP GET /js/adminlte.min.js responded 200 in 13.9758 ms
+2026-12-17 11:15:45.795 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 26.0582 ms
+2026-12-17 11:15:45.799 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\bootstrap-theme\dataTables.bootstrap5.min.js'
+2026-12-17 11:15:45.800 +08:00 [INF] HTTP GET /lib/datatables/js/dataTables.min.js responded 200 in 16.6167 ms
+2026-12-17 11:15:45.810 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js - 200 18276 text/javascript 124.1945ms
+2026-12-17 11:15:45.811 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78474 text/javascript 139.9582ms
+2026-12-17 11:15:45.812 +08:00 [INF] HTTP GET /lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js responded 200 in 14.5624 ms
+2026-12-17 11:15:45.813 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/webfonts/fa-solid-900.woff2 - null null
+2026-12-17 11:15:45.813 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/webfonts/fa-regular-400.woff2 - null null
+2026-12-17 11:15:45.822 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js - 200 1473 text/javascript 132.6296ms
+2026-12-17 11:15:45.814 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.min.js - 200 98042 text/javascript 128.0273ms
+2026-12-17 11:15:45.830 +08:00 [INF] Sending file. Request path: '/lib/webfonts/fa-regular-400.woff2'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\webfonts\fa-regular-400.woff2'
+2026-12-17 11:15:45.830 +08:00 [INF] Sending file. Request path: '/lib/webfonts/fa-solid-900.woff2'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\webfonts\fa-solid-900.woff2'
+2026-12-17 11:15:45.835 +08:00 [INF] HTTP GET /lib/webfonts/fa-regular-400.woff2 responded 200 in 7.6292 ms
+2026-12-17 11:15:45.836 +08:00 [INF] HTTP GET /lib/webfonts/fa-solid-900.woff2 responded 200 in 12.0684 ms
+2026-12-17 11:15:45.837 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/webfonts/fa-regular-400.woff2 - 200 25472 font/woff2 24.6009ms
+2026-12-17 11:15:45.839 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/webfonts/fa-solid-900.woff2 - 200 158220 font/woff2 26.4501ms
+2026-12-17 11:15:45.848 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - null null
+2026-12-17 11:15:45.848 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-17 11:15:45.851 +08:00 [INF] HTTP GET /css/adminlte.min.css.map responded 404 in 0.5724 ms
+2026-12-17 11:15:45.857 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - 404 0 null 8.491ms
+2026-12-17 11:15:45.864 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/css/adminlte.min.css.map, Response status code: 404
+2026-12-17 11:15:45.867 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-17 11:15:45.869 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 15.9791 ms
+2026-12-17 11:15:45.870 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 22.2912ms
+2026-12-17 11:15:45.879 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-17 11:15:45.879 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - null null
+2026-12-17 11:15:45.887 +08:00 [INF] HTTP GET /js/adminlte.min.js.map responded 404 in 1.1073 ms
+2026-12-17 11:15:45.892 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-17 11:15:45.893 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - 404 0 null 13.1723ms
+2026-12-17 11:15:45.894 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 12.4743 ms
+2026-12-17 11:15:45.897 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/js/adminlte.min.js.map, Response status code: 404
+2026-12-17 11:15:45.898 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 20.153ms
+2026-12-17 11:15:45.951 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797477345849 - null null
+2026-12-17 11:15:45.956 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:15:45.958 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 11:15:45.961 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-17 11:15:45.967 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-17 11:15:45.970 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 5.7800 ms
+2026-12-17 11:15:45.972 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 10.7779ms
+2026-12-17 11:15:45.981 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-17 11:15:45.985 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 25.6849ms
+2026-12-17 11:15:45.986 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 11:15:45.987 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 32.7878 ms
+2026-12-17 11:15:45.990 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797477345849 - 200 null application/json; charset=utf-8 40.9375ms
+2026-12-17 13:14:38.425 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder - null null
+2026-12-17 13:14:38.440 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 13:14:38.441 +08:00 [INF] Route matched with {action = "Index", controller = "PurchaseOrder"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 13:14:38.450 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-17 13:14:38.455 +08:00 [INF] Executed ViewResult - view Index executed in 11.9333ms.
+2026-12-17 13:14:38.459 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.Index (MIS) in 16.9316ms
+2026-12-17 13:14:38.460 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 13:14:38.461 +08:00 [INF] HTTP GET /PurchaseOrder responded 200 in 21.4912 ms
+2026-12-17 13:14:38.465 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder - 200 null text/html; charset=utf-8 39.9416ms
+2026-12-17 13:14:38.573 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-17 13:14:38.573 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-17 13:14:38.573 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-17 13:14:38.584 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js - null null
+2026-12-17 13:14:38.587 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.rowGroup.min.js - null null
+2026-12-17 13:14:38.592 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-17 13:14:38.574 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css - null null
+2026-12-17 13:14:38.574 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/fontawesome/all.min.css - null null
+2026-12-17 13:14:38.576 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css - null null
+2026-12-17 13:14:38.578 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/css/rowGroup.dataTables.min.css - null null
+2026-12-17 13:14:38.614 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-17 13:14:38.583 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-17 13:14:38.619 +08:00 [INF] Sending file. Request path: '/lib/datatables/css/rowGroup.dataTables.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\css\rowGroup.dataTables.min.css'
+2026-12-17 13:14:38.617 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 35.2621 ms
+2026-12-17 13:14:38.622 +08:00 [INF] HTTP GET /lib/datatables/css/rowGroup.dataTables.min.css responded 200 in 5.5611 ms
+2026-12-17 13:14:38.626 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 52.6441ms
+2026-12-17 13:14:38.583 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/purchaseorder.js - null null
+2026-12-17 13:14:38.627 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/css/rowGroup.dataTables.min.css - 200 1343 text/css 49.3112ms
+2026-12-17 13:14:38.583 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-17 13:14:38.587 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.min.js - null null
+2026-12-17 13:14:38.640 +08:00 [INF] Sending file. Request path: '/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\css\bootstrap-theme\dataTables.bootstrap5.min.css'
+2026-12-17 13:14:38.644 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-17 13:14:38.645 +08:00 [INF] HTTP GET /lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css responded 200 in 32.8674 ms
+2026-12-17 13:14:38.587 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js - null null
+2026-12-17 13:14:38.648 +08:00 [INF] Sending file. Request path: '/js/purchaseorder.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\purchaseorder.js'
+2026-12-17 13:14:38.647 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 25.9637 ms
+2026-12-17 13:14:38.653 +08:00 [INF] HTTP GET /js/purchaseorder.js responded 200 in 20.1388 ms
+2026-12-17 13:14:38.650 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css - 200 19708 text/css 72.8455ms
+2026-12-17 13:14:38.658 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/purchaseorder.js - 200 8970 text/javascript 74.4029ms
+2026-12-17 13:14:38.657 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78474 text/javascript 73.7928ms
+2026-12-17 13:14:38.593 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-17 13:14:38.592 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=2qMLeHXFqiWQouN8O56wWLsmCURISMTG-lQq0Xb_9zM - null null
+2026-12-17 13:14:38.669 +08:00 [INF] HTTP GET /css/site.css responded 200 in 82.3401 ms
+2026-12-17 13:14:38.598 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-17 13:14:38.675 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-17 13:14:38.673 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 99.9656ms
+2026-12-17 13:14:38.678 +08:00 [INF] HTTP GET /js/site.js responded 200 in 6.1035 ms
+2026-12-17 13:14:38.687 +08:00 [INF] Sending file. Request path: '/lib/fontawesome/all.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\fontawesome\all.min.css'
+2026-12-17 13:14:38.689 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=2qMLeHXFqiWQouN8O56wWLsmCURISMTG-lQq0Xb_9zM - 200 2283 text/javascript 96.641ms
+2026-12-17 13:14:38.692 +08:00 [INF] HTTP GET /lib/fontawesome/all.min.css responded 200 in 82.4047 ms
+2026-12-17 13:14:38.696 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\bootstrap-theme\dataTables.bootstrap5.min.js'
+2026-12-17 13:14:38.703 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-17 13:14:38.706 +08:00 [INF] HTTP GET /lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js responded 200 in 53.4275 ms
+2026-12-17 13:14:38.708 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 66.5832 ms
+2026-12-17 13:14:38.712 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js - 200 1473 text/javascript 124.7074ms
+2026-12-17 13:14:38.713 +08:00 [INF] Sending file. Request path: '/css/adminlte.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\adminlte.min.css'
+2026-12-17 13:14:38.713 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89503 text/javascript 130.1926ms
+2026-12-17 13:14:38.708 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 109.6187ms
+2026-12-17 13:14:38.712 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/fontawesome/all.min.css - 200 96526 text/css 129.0649ms
+2026-12-17 13:14:38.598 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-17 13:14:38.605 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 13.3449ms
+2026-12-17 13:14:38.625 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/dataTables.rowGroup.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\dataTables.rowGroup.min.js'
+2026-12-17 13:14:38.719 +08:00 [INF] HTTP GET /css/adminlte.min.css responded 200 in 112.5722 ms
+2026-12-17 13:14:38.720 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-17 13:14:38.720 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/dataTables.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\dataTables.min.js'
+2026-12-17 13:14:38.721 +08:00 [INF] Sending file. Request path: '/js/adminlte.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\adminlte.min.js'
+2026-12-17 13:14:38.730 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.7678 ms
+2026-12-17 13:14:38.733 +08:00 [INF] HTTP GET /lib/datatables/js/dataTables.rowGroup.min.js responded 200 in 134.3385 ms
+2026-12-17 13:14:38.735 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css - 200 298761 text/css 161.4496ms
+2026-12-17 13:14:38.736 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 158.4933 ms
+2026-12-17 13:14:38.739 +08:00 [INF] HTTP GET /lib/datatables/js/dataTables.min.js responded 200 in 95.5624 ms
+2026-12-17 13:14:38.740 +08:00 [INF] HTTP GET /js/adminlte.min.js responded 200 in 147.9826 ms
+2026-12-17 13:14:38.749 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js - 200 18276 text/javascript 165.67ms
+2026-12-17 13:14:38.743 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.rowGroup.min.js - 200 4108 text/javascript 156.2177ms
+2026-12-17 13:14:38.747 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162726 text/css 173.516ms
+2026-12-17 13:14:38.748 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.min.js - 200 98042 text/javascript 161.2557ms
+2026-12-17 13:14:38.742 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 143.392ms
+2026-12-17 13:14:38.761 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-17 13:14:38.775 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/webfonts/fa-solid-900.woff2 - null null
+2026-12-17 13:14:38.775 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/webfonts/fa-regular-400.woff2 - null null
+2026-12-17 13:14:38.805 +08:00 [INF] Sending file. Request path: '/lib/webfonts/fa-solid-900.woff2'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\webfonts\fa-solid-900.woff2'
+2026-12-17 13:14:38.805 +08:00 [INF] Sending file. Request path: '/lib/webfonts/fa-regular-400.woff2'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\webfonts\fa-regular-400.woff2'
+2026-12-17 13:14:38.807 +08:00 [INF] HTTP GET /lib/webfonts/fa-solid-900.woff2 responded 200 in 29.5578 ms
+2026-12-17 13:14:38.808 +08:00 [INF] HTTP GET /lib/webfonts/fa-regular-400.woff2 responded 200 in 26.6755 ms
+2026-12-17 13:14:38.810 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/webfonts/fa-solid-900.woff2 - 200 158220 font/woff2 35.5181ms
+2026-12-17 13:14:38.811 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/webfonts/fa-regular-400.woff2 - 200 25472 font/woff2 36.4449ms
+2026-12-17 13:14:38.823 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-17 13:14:38.823 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - null null
+2026-12-17 13:14:38.830 +08:00 [INF] HTTP GET /css/adminlte.min.css.map responded 404 in 0.6117 ms
+2026-12-17 13:14:38.832 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - 404 0 null 9.1444ms
+2026-12-17 13:14:38.836 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/css/adminlte.min.css.map, Response status code: 404
+2026-12-17 13:14:38.847 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-17 13:14:38.849 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 22.9773 ms
+2026-12-17 13:14:38.850 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 27.2808ms
+2026-12-17 13:14:38.870 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-17 13:14:38.870 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - null null
+2026-12-17 13:14:38.878 +08:00 [INF] HTTP GET /js/adminlte.min.js.map responded 404 in 0.3918 ms
+2026-12-17 13:14:38.883 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - 404 0 null 13.0237ms
+2026-12-17 13:14:38.889 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/js/adminlte.min.js.map, Response status code: 404
+2026-12-17 13:14:38.902 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-17 13:14:38.904 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 30.0622 ms
+2026-12-17 13:14:38.906 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 36.5344ms
+2026-12-17 13:14:39.007 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797484478823 - null null
+2026-12-17 13:14:39.010 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 13:14:39.011 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 13:14:39.034 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-17 13:14:39.041 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-17 13:14:39.042 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 5.4666 ms
+2026-12-17 13:14:39.044 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 10.1642ms
+2026-12-17 13:14:42.305 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-17 13:14:42.308 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 3289.4143ms
+2026-12-17 13:14:42.310 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 13:14:42.310 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 3300.6937 ms
+2026-12-17 13:14:42.311 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797484478823 - 200 null application/json; charset=utf-8 3304.7825ms
+2026-12-17 13:14:45.379 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder - null null
+2026-12-17 13:14:45.383 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 13:14:45.384 +08:00 [INF] Route matched with {action = "Index", controller = "PurchaseOrder"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 13:14:45.385 +08:00 [INF] Executing ViewResult, running view Index.
+2026-12-17 13:14:45.392 +08:00 [INF] Executed ViewResult - view Index executed in 6.9996ms.
+2026-12-17 13:14:45.394 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.Index (MIS) in 9.1335ms
+2026-12-17 13:14:45.395 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.Index (MIS)'
+2026-12-17 13:14:45.396 +08:00 [INF] HTTP GET /PurchaseOrder responded 200 in 13.1341 ms
+2026-12-17 13:14:45.398 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder - 200 null text/html; charset=utf-8 19.0138ms
+2026-12-17 13:14:45.472 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-17 13:14:45.475 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-12-17 13:14:45.476 +08:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.9370 ms
+2026-12-17 13:14:45.478 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-12-17 13:14:45.485 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css - null null
+2026-12-17 13:14:45.487 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css - null null
+2026-12-17 13:14:45.490 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/site.js?v=2qMLeHXFqiWQouN8O56wWLsmCURISMTG-lQq0Xb_9zM - null null
+2026-12-17 13:14:45.490 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js - null null
+2026-12-17 13:14:45.490 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.rowGroup.min.js - null null
+2026-12-17 13:14:45.490 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.min.js - null null
+2026-12-17 13:14:45.515 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/dataTables.rowGroup.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\dataTables.rowGroup.min.js'
+2026-12-17 13:14:45.521 +08:00 [INF] Sending file. Request path: '/css/adminlte.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\adminlte.min.css'
+2026-12-17 13:14:45.522 +08:00 [INF] HTTP GET /lib/datatables/js/dataTables.rowGroup.min.js responded 200 in 9.6187 ms
+2026-12-17 13:14:45.490 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js - null null
+2026-12-17 13:14:45.490 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-12-17 13:14:45.526 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.rowGroup.min.js - 200 4108 text/javascript 35.801ms
+2026-12-17 13:14:45.524 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/dataTables.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\dataTables.min.js'
+2026-12-17 13:14:45.490 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - null null
+2026-12-17 13:14:45.505 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\site.js'
+2026-12-17 13:14:45.537 +08:00 [INF] HTTP GET /lib/datatables/js/dataTables.min.js responded 200 in 18.4522 ms
+2026-12-17 13:14:45.536 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-12-17 13:14:45.545 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/dataTables.min.js - 200 98042 text/javascript 54.7408ms
+2026-12-17 13:14:45.542 +08:00 [INF] HTTP GET /js/site.js responded 200 in 39.1220 ms
+2026-12-17 13:14:45.499 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_vs/browserLink - null null
+2026-12-17 13:14:45.491 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-17 13:14:45.546 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 14.1615 ms
+2026-12-17 13:14:45.545 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-12-17 13:14:45.550 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/site.js?v=2qMLeHXFqiWQouN8O56wWLsmCURISMTG-lQq0Xb_9zM - 200 2283 text/javascript 59.8657ms
+2026-12-17 13:14:45.559 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78474 text/javascript 68.9672ms
+2026-12-17 13:14:45.559 +08:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 19.6197 ms
+2026-12-17 13:14:45.490 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/purchaseorder.js - null null
+2026-12-17 13:14:45.487 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/datatables/css/rowGroup.dataTables.min.css - null null
+2026-12-17 13:14:45.574 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/jquery/dist/jquery.min.js - 200 89503 text/javascript 84.4528ms
+2026-12-17 13:14:45.571 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_vs/browserLink - 200 null text/javascript; charset=UTF-8 72.4557ms
+2026-12-17 13:14:45.581 +08:00 [INF] Sending file. Request path: '/lib/datatables/css/rowGroup.dataTables.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\css\rowGroup.dataTables.min.css'
+2026-12-17 13:14:45.579 +08:00 [INF] Sending file. Request path: '/js/purchaseorder.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\purchaseorder.js'
+2026-12-17 13:14:45.481 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 9.4249ms
+2026-12-17 13:14:45.488 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-12-17 13:14:45.484 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - null null
+2026-12-17 13:14:45.487 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\css\site.css'
+2026-12-17 13:14:45.586 +08:00 [INF] HTTP GET /lib/datatables/css/rowGroup.dataTables.min.css responded 200 in 6.3922 ms
+2026-12-17 13:14:45.595 +08:00 [INF] Sending file. Request path: '/MIS.styles.css'. Physical path: 'D:\MIS\MIS\MIS\obj\Debug\net8.0\scopedcss\bundle\MIS.styles.css'
+2026-12-17 13:14:45.587 +08:00 [INF] HTTP GET /js/purchaseorder.js responded 200 in 11.1161 ms
+2026-12-17 13:14:45.590 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-17 13:14:45.591 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 112.1735 ms
+2026-12-17 13:14:45.594 +08:00 [INF] HTTP GET /css/site.css responded 200 in 108.1615 ms
+2026-12-17 13:14:45.485 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/fontawesome/all.min.css - null null
+2026-12-17 13:14:45.524 +08:00 [INF] HTTP GET /css/adminlte.min.css responded 200 in 35.3452 ms
+2026-12-17 13:14:45.598 +08:00 [INF] HTTP GET /MIS.styles.css responded 200 in 5.2552 ms
+2026-12-17 13:14:45.597 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/css/rowGroup.dataTables.min.css - 200 1343 text/css 110.3831ms
+2026-12-17 13:14:45.600 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/purchaseorder.js - 200 8970 text/javascript 110.5627ms
+2026-12-17 13:14:45.604 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css - 200 162726 text/css 128.7758ms
+2026-12-17 13:14:45.609 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 131.3246ms
+2026-12-17 13:14:45.616 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css - 200 298761 text/css 130.8443ms
+2026-12-17 13:14:45.501 +08:00 [INF] Sending file. Request path: '/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\css\bootstrap-theme\dataTables.bootstrap5.min.css'
+2026-12-17 13:14:45.530 +08:00 [INF] Sending file. Request path: '/js/adminlte.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\js\adminlte.min.js'
+2026-12-17 13:14:45.510 +08:00 [INF] Sending file. Request path: '/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\datatables\js\bootstrap-theme\dataTables.bootstrap5.min.js'
+2026-12-17 13:14:45.557 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/_framework/aspnetcore-browser-refresh.js - 200 13742 application/javascript; charset=utf-8 66.3189ms
+2026-12-17 13:14:45.618 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/MIS.styles.css?v=3vGgIEyxLC148gboDBF5PE8EZpqlN2che9SX65y9-7s - 200 1121 text/css 134.8872ms
+2026-12-17 13:14:45.618 +08:00 [INF] Sending file. Request path: '/lib/fontawesome/all.min.css'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\fontawesome\all.min.css'
+2026-12-17 13:14:45.637 +08:00 [INF] HTTP GET /lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css responded 200 in 144.1679 ms
+2026-12-17 13:14:45.638 +08:00 [INF] HTTP GET /js/adminlte.min.js responded 200 in 110.0405 ms
+2026-12-17 13:14:45.639 +08:00 [INF] HTTP GET /lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js responded 200 in 129.6095 ms
+2026-12-17 13:14:45.644 +08:00 [INF] HTTP GET /lib/fontawesome/all.min.css responded 200 in 33.1846 ms
+2026-12-17 13:14:45.646 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/css/bootstrap-theme/dataTables.bootstrap5.min.css - 200 19708 text/css 159.6083ms
+2026-12-17 13:14:45.648 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js - 200 18276 text/javascript 158.2929ms
+2026-12-17 13:14:45.650 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/datatables/js/bootstrap-theme/dataTables.bootstrap5.min.js - 200 1473 text/javascript 159.6816ms
+2026-12-17 13:14:45.651 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/fontawesome/all.min.css - 200 96526 text/css 166.232ms
+2026-12-17 13:14:45.705 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/webfonts/fa-solid-900.woff2 - null null
+2026-12-17 13:14:45.705 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/webfonts/fa-regular-400.woff2 - null null
+2026-12-17 13:14:45.718 +08:00 [INF] Sending file. Request path: '/lib/webfonts/fa-regular-400.woff2'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\webfonts\fa-regular-400.woff2'
+2026-12-17 13:14:45.719 +08:00 [INF] Sending file. Request path: '/lib/webfonts/fa-solid-900.woff2'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\webfonts\fa-solid-900.woff2'
+2026-12-17 13:14:45.719 +08:00 [INF] HTTP GET /lib/webfonts/fa-regular-400.woff2 responded 200 in 6.9129 ms
+2026-12-17 13:14:45.720 +08:00 [INF] HTTP GET /lib/webfonts/fa-solid-900.woff2 responded 200 in 11.9288 ms
+2026-12-17 13:14:45.722 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/webfonts/fa-regular-400.woff2 - 200 25472 font/woff2 16.9103ms
+2026-12-17 13:14:45.723 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/webfonts/fa-solid-900.woff2 - 200 158220 font/woff2 18.317ms
+2026-12-17 13:14:45.747 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-12-17 13:14:45.747 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - null null
+2026-12-17 13:14:45.756 +08:00 [INF] HTTP GET /css/adminlte.min.css.map responded 404 in 0.8639 ms
+2026-12-17 13:14:45.760 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/css/adminlte.min.css.map - 404 0 null 13.1638ms
+2026-12-17 13:14:45.772 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-12-17 13:14:45.773 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/css/adminlte.min.css.map, Response status code: 404
+2026-12-17 13:14:45.774 +08:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 24.7720 ms
+2026-12-17 13:14:45.779 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-12-17 13:14:45.779 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - null null
+2026-12-17 13:14:45.781 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 33.9349ms
+2026-12-17 13:14:45.787 +08:00 [INF] HTTP GET /js/adminlte.min.js.map responded 404 in 0.6227 ms
+2026-12-17 13:14:45.793 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-12-17 13:14:45.796 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/js/adminlte.min.js.map - 404 0 null 16.4668ms
+2026-12-17 13:14:45.797 +08:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 14.3364 ms
+2026-12-17 13:14:45.801 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7167/js/adminlte.min.js.map, Response status code: 404
+2026-12-17 13:14:45.803 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 25.9973ms
+2026-12-17 13:14:45.886 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797484485677 - null null
+2026-12-17 13:14:45.893 +08:00 [INF] Executing endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 13:14:45.895 +08:00 [INF] Route matched with {action = "GetPurchaseOrders", controller = "PurchaseOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPurchaseOrders(Int32, Int32, Int32, System.String) on controller MIS.Controllers.PurchaseOrderController (MIS).
+2026-12-17 13:14:45.909 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7167/favicon.ico - null null
+2026-12-17 13:14:45.915 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\MIS\MIS\MIS\wwwroot\favicon.ico'
+2026-12-17 13:14:45.917 +08:00 [INF] HTTP GET /favicon.ico responded 200 in 4.8486 ms
+2026-12-17 13:14:45.919 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/favicon.ico - 200 5430 image/x-icon 11.015ms
+2026-12-17 13:14:45.921 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[MIS.Models.PurchaseOrder, MIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-17 13:14:45.925 +08:00 [INF] Executed action MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS) in 28.3442ms
+2026-12-17 13:14:45.926 +08:00 [INF] Executed endpoint 'MIS.Controllers.PurchaseOrderController.GetPurchaseOrders (MIS)'
+2026-12-17 13:14:45.928 +08:00 [INF] HTTP GET /PurchaseOrder/GetPurchaseOrders responded 200 in 34.8692 ms
+2026-12-17 13:14:45.930 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7167/PurchaseOrder/GetPurchaseOrders?draw=1&columns%5B0%5D%5Bdata%5D=podate&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=pono&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=pokey&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=supplierName&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=totalDue&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=true&columns%5B4%5D%5Borderable%5D=true&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B5%5D%5Bdata%5D=remarks&columns%5B5%5D%5Bname%5D=&columns%5B5%5D%5Bsearchable%5D=true&columns%5B5%5D%5Borderable%5D=true&columns%5B5%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B5%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B6%5D%5Bdata%5D=&columns%5B6%5D%5Bname%5D=&columns%5B6%5D%5Bsearchable%5D=false&columns%5B6%5D%5Borderable%5D=false&columns%5B6%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B6%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1797484485677 - 200 null application/json; charset=utf-8 44.4137ms
